@@ -501,15 +501,6 @@
   <programme start="20261224030000 +0000" stop="20261224040000 +0000" channel="MercyandTruthMinistriesTelevision.jm">
     <title>The Master’s Word</title>
   </programme>
-  <programme start="20261220060000 +0000" stop="20261220070000 +0000" channel="RETV.jm">
-    <title>VP RECORDS BUSY SIGNAL-PARTS OF THE PUZZLE</title>
-  </programme>
-  <programme start="20261220070000 +0000" stop="20261220080000 +0000" channel="RETV.jm">
-    <title>PLAYLISTED VIDEOS 08.22-01</title>
-  </programme>
-  <programme start="20261220080000 +0000" stop="20261220100000 +0000" channel="RETV.jm">
-    <title>RED BULL DANCE YOUR STYLE 2025</title>
-  </programme>
   <programme start="20261220100000 +0000" stop="20261220110000 +0000" channel="RETV.jm">
     <title>UNPLUGGED-KEVIN DOWNSWELL 2016</title>
   </programme>
@@ -609,19 +600,22 @@
   <programme start="20261221183500 +0000" stop="20261221190500 +0000" channel="RETV.jm">
     <title>CARNIVAL HIGHLIGHTS 2025 PART 1</title>
   </programme>
-  <programme start="20261220061500 +0000" stop="20261220082959 +0000" channel="TVJ.jm">
-    <title>Labour Day Concert</title>
+  <programme start="20261221190500 +0000" stop="20261221200000 +0000" channel="RETV.jm">
+    <title>REGGAE SUMFEST PLAYLISTED NIGHT 2-2024</title>
   </programme>
-  <programme start="20261220083000 +0000" stop="20261220085959 +0000" channel="TVJ.jm">
-    <title>Centrally Speaking</title>
+  <programme start="20261221200000 +0000" stop="20261221203000 +0000" channel="RETV.jm">
+    <title>DAYBREAK-UMBRELLA BRUNCH-MILK AND HONEY</title>
   </programme>
-  <programme start="20261220090000 +0000" stop="20261220095659 +0000" channel="TVJ.jm">
-    <title>Candid With� SSP Lindsay</title>
+  <programme start="20261221203000 +0000" stop="20261221210000 +0000" channel="RETV.jm">
+    <title>CARNIVAL HIGHLIGHTS 2025 PART 2</title>
   </programme>
-  <programme start="20261220095700 +0000" stop="20261220100000 +0000" channel="TVJ.jm">
-    <title>NATIONAL ANTHEM</title>
+  <programme start="20261221210000 +0000" stop="20261221220000 +0000" channel="RETV.jm">
+    <title>REGGAE SUMFEST 2025 NIGHT 2 HIGHLIGHTS</title>
   </programme>
-  <programme start="20261220100000 +0000" stop="20261220110000 +0000" channel="TVJ.jm">
+  <programme start="20261221220000 +0000" stop="20261221230000 +0000" channel="RETV.jm">
+    <title>VP RECORDS BUSY SIGNAL-PARTS OF THE PUZZLE</title>
+  </programme>
+  <programme start="20261220100119 +0000" stop="20261220110000 +0000" channel="TVJ.jm">
     <title>Universal Church for the Kingdom of God</title>
   </programme>
   <programme start="20261220110000 +0000" stop="20261220113000 +0000" channel="TVJ.jm">
@@ -732,16 +726,7 @@
   <programme start="20261221033000 +0000" stop="20261221034500 +0000" channel="TVJ.jm">
     <title>Weekend News</title>
   </programme>
-  <programme start="20261220063000 +0000" stop="20261220073000 +0000" channel="TVJSportsNetwork.jm">
-    <title>ISSA BOYS AND GIRLS CHAMPS 2026 HIGHLIGHTS DAY 3</title>
-  </programme>
-  <programme start="20261220073000 +0000" stop="20261220083000 +0000" channel="TVJSportsNetwork.jm">
-    <title>JAAA NATIONAL CHAMPS 2026-DAY 1 HIGHLIGHTS</title>
-  </programme>
-  <programme start="20261220083000 +0000" stop="20261220093000 +0000" channel="TVJSportsNetwork.jm">
-    <title>JAAA NATIONAL CHAMPS 2026-DAY 2 HIGHLIGHTS</title>
-  </programme>
-  <programme start="20261220093000 +0000" stop="20261220103000 +0000" channel="TVJSportsNetwork.jm">
+  <programme start="20261220100119 +0000" stop="20261220103000 +0000" channel="TVJSportsNetwork.jm">
     <title>JAAA NATIONAL CHAMPS 2026-DAY 3 HIGHLIGHTS</title>
   </programme>
   <programme start="20261220103000 +0000" stop="20261220110000 +0000" channel="TVJSportsNetwork.jm">
