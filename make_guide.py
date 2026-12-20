@@ -1,24 +1,33 @@
-"""Builds guide.xml (XMLTV) for TVJ, TVJSN, RETV and JNN.
+"""Builds guide.xml (XMLTV) for TVJ, TVJSN, RETV, JNN, Caribbean Gospel TV and MTM TV.
 
-Sources: 1spotmedia's guide feed (TVJ, TVJSN, RETV) and epgshare01 (JNN).
+Sources: 1spotmedia's guide feed (TVJ, TVJSN, RETV), epgshare01 (JNN, Caribbean
+Gospel TV) and the schedule on mercyandtruth.tv (MTM TV).
 No login, password or key is used. Only Python's standard library is needed.
 """
 import gzip
+import html
 import json
+import re
 import sys
+import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 
 FEED = "https://insight-api-shared.univtec.com/interface/epg"
 SHARE = "https://epgshare01.online/epgshare01/epg_ripper_JM1.xml.gz"
-CHANNELS = {"TVJ.jm": "TVJ", "TVJSportsNetwork.jm": "TVJSN", "JNN.jm": "JNN", "RETV.jm": "RETV"}
+CHANNELS = {"TVJ.jm": "TVJ", "TVJSportsNetwork.jm": "TVJSN", "JNN.jm": "JNN", "RETV.jm": "RETV",
+            "CaribbeanGospelTV.jm": "Caribbean Gospel TV", "MercyandTruthMinistriesTelevision.jm": "MTM TV"}
+SHARE_IDS = {"Jamaican.News.Network.jm": "JNN.jm", "CGTV.jm": "CaribbeanGospelTV.jm"}
+MTM = "https://www.mercyandtruth.tv/wp-admin/admin-ajax.php"
+JAMAICA = timezone(timedelta(hours=-5))
 FEED_IDS = {"TVJ": "TVJ.jm", "TVJ Sports Network": "TVJSportsNetwork.jm", "RETV": "RETV.jm"}
 SKIP = {"", "No Program", "No Display"}
 
 
-def get(url, headers=None):
-    req = urllib.request.Request(url, headers={"User-Agent": "jamaica-tv-guide", **(headers or {})})
+def get(url, headers=None, data=None):
+    body = urllib.parse.urlencode(data).encode() if data else None
+    req = urllib.request.Request(url, data=body, headers={"User-Agent": "jamaica-tv-guide", **(headers or {})})
     with urllib.request.urlopen(req, timeout=60) as r:
         return r.read()
 
@@ -41,10 +50,39 @@ def from_feed(raw):
 def from_share(raw):
     out = []
     for p in ET.fromstring(gzip.decompress(raw)).iter("programme"):
-        if p.get("channel") == "Jamaican.News.Network.jm":
+        cid = SHARE_IDS.get(p.get("channel"))
+        if cid:
             start, stop = (datetime.strptime(p.get(k), "%Y%m%d%H%M%S %z") for k in ("start", "stop"))
-            out.append(("JNN.jm", start, stop, p.findtext("title") or "JNN"))
+            out.append((cid, start, stop, p.findtext("title") or CHANNELS[cid]))
     return out
+
+
+def mtm_day(page, day):
+    """Start times and titles from one day of MTM's schedule page."""
+    out = {}
+    for row in re.findall(r"<tr.*?</tr>", page, re.S):
+        t = re.search(r"(\d{1,2}:\d\d\s*[ap]m)", row, re.I)
+        n = re.search(r"<h3[^>]*>(.*?)</h3>", row, re.S)
+        if t and n:
+            clock = datetime.strptime(re.sub(r"\s+", " ", t[1]).lower(), "%I:%M %p")
+            title = html.unescape(re.sub(r"<[^>]+>", "", n[1])).strip()
+            out[datetime(day.year, day.month, day.day, clock.hour, clock.minute, tzinfo=JAMAICA)] = title
+    return out
+
+
+def from_mtm(days=4):
+    starts = {}
+    options = json.dumps({"style": "2", "channel": "MTMTV", "before_today": "3", "after_today": "7", "ID": "ex-7134"})
+    for i in range(days):
+        day = (datetime.now(JAMAICA) + timedelta(days=i)).date()
+        stamp = int(datetime(day.year, day.month, day.day, tzinfo=timezone.utc).timestamp())
+        raw = get(MTM, data={"action": "extvs_get_schedule_simple", "param_shortcode": options,
+                             "date": stamp, "chanel": "MTMTV"})
+        starts.update(mtm_day(json.loads(raw)["html"], day))
+    times = sorted(starts)
+    # Each programme runs until the next one starts, up to 4 hours.
+    return [("MercyandTruthMinistriesTelevision.jm", a, min(b, a + timedelta(hours=4)), starts[a])
+            for a, b in zip(times, times[1:])]
 
 
 def build(items):
@@ -63,16 +101,17 @@ def main():
     items = from_feed(get(FEED, {"x-tenant-id": "rjr", "platform": "web"}))
     if not items:
         sys.exit("No 1spotmedia listings found, so the last guide was kept.")
-    try:
-        items += from_share(get(SHARE))
-    except Exception as err:  # JNN is optional: keep going without it
-        print("JNN skipped:", err)
+    # These sources are optional: keep going without them.
+    for name, load in (("JNN and Caribbean Gospel TV", lambda: from_share(get(SHARE))), ("MTM TV", from_mtm)):
+        try:
+            items += load()
+        except Exception as err:
+            print(name, "skipped:", err)
     with open("guide.xml", "wb") as f:
         f.write(build(items))
-    jamaica = timezone(timedelta(hours=-5))
     for cid, name in CHANNELS.items():
         ends = [i[2] for i in items if i[0] == cid]
-        print(name, len(ends), "programmes, until", max(ends).astimezone(jamaica).strftime("%a %H:%M") if ends else "-")
+        print(name, len(ends), "programmes, until", max(ends).astimezone(JAMAICA).strftime("%a %H:%M") if ends else "-")
 
 
 if __name__ == "__main__":
