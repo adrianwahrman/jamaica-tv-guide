@@ -4,6 +4,9 @@ on:
     # 2:07, 8:07, 14:07 and 20:07 Jamaica time. Not on the hour: GitHub is busiest then and may skip runs.
     - cron: "7 2,8,14,20 * * *"
       timezone: "America/Jamaica"
+    # Extra overnight tries at 23:37, 3:37 and 5:37, after 1spotmedia adds the next day's TVJ shows.
+    - cron: "37 23,3,5 * * *"
+      timezone: "America/Jamaica"
   workflow_dispatch:          # adds a "Run workflow" button
 permissions:
   contents: write             # lets the job save guide.xml in this repository only
