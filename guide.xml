@@ -513,12 +513,6 @@
   <programme start="20261225030000 +0000" stop="20261225033000 +0000" channel="MercyandTruthMinistriesTelevision.jm">
     <title>The Physician Needs The Great Physician</title>
   </programme>
-  <programme start="20261221030000 +0000" stop="20261221040000 +0000" channel="RETV.jm">
-    <title>VIDEO BLOCKS REGGAE SUMFEST 2025 NIGHT 1</title>
-  </programme>
-  <programme start="20261221040000 +0000" stop="20261221043000 +0000" channel="RETV.jm">
-    <title>DREAM WEEKEND 2025 HIGHLIGHTS</title>
-  </programme>
   <programme start="20261221043000 +0000" stop="20261221050000 +0000" channel="RETV.jm">
     <title>TEEN ACCELERATE-S02E05</title>
   </programme>
@@ -636,9 +630,6 @@
   <programme start="20261222150000 +0000" stop="20261222170000 +0000" channel="RETV.jm">
     <title>SMILE JAMAICA-2026.12.22</title>
   </programme>
-  <programme start="20261221033000 +0000" stop="20261221034500 +0000" channel="TVJ.jm">
-    <title>Weekend News</title>
-  </programme>
   <programme start="20261221034500 +0000" stop="20261221095959 +0000" channel="TVJ.jm">
     <title>Higher Praise Show 12</title>
   </programme>
@@ -746,9 +737,6 @@
   </programme>
   <programme start="20261222040000 +0000" stop="20261222043000 +0000" channel="TVJ.jm">
     <title>Entertainment Report 2026 (RB)</title>
-  </programme>
-  <programme start="20261221030121 +0000" stop="20261221040000 +0000" channel="TVJSportsNetwork.jm">
-    <title>GIBSON MCCOOK RELAYS 2026 HIGHLIGHTS</title>
   </programme>
   <programme start="20261221040000 +0000" stop="20261221052959 +0000" channel="TVJSportsNetwork.jm">
     <title>Fight Night 2: Main Fight</title>
