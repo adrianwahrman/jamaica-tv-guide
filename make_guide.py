@@ -1,7 +1,7 @@
-"""Builds guide.xml (XMLTV) for TVJ, TVJSN, RETV, JNN, Caribbean Gospel TV and MTM TV.
+"""Builds guide.xml (XMLTV) for TVJ, TVJSN, RETV, JNN, Caribbean Gospel TV, MTM TV and The Islamic Network.
 
 Sources: 1spotmedia's guide feed (TVJ, TVJSN, RETV), epgshare01 (JNN, Caribbean
-Gospel TV) and the schedule on mercyandtruth.tv (MTM TV).
+Gospel TV), the schedule on mercyandtruth.tv (MTM TV) and FreeEPG (The Islamic Network).
 No login, password or key is used. Only Python's standard library is needed.
 """
 import gzip
@@ -17,8 +17,11 @@ from datetime import datetime, timedelta, timezone
 FEED = "https://insight-api-shared.univtec.com/interface/epg"
 SHARE = "https://epgshare01.online/epgshare01/epg_ripper_JM1.xml.gz"
 CHANNELS = {"TVJ.jm": "TVJ", "TVJSportsNetwork.jm": "TVJSN", "JNN.jm": "JNN", "RETV.jm": "RETV",
-            "CaribbeanGospelTV.jm": "Caribbean Gospel TV", "MercyandTruthMinistriesTelevision.jm": "MTM TV"}
+            "CaribbeanGospelTV.jm": "Caribbean Gospel TV", "MercyandTruthMinistriesTelevision.jm": "MTM TV",
+            "TheIslamicNetwork.tt": "The Islamic Network"}
 SHARE_IDS = {"Jamaican.News.Network.jm": "JNN.jm", "CGTV.jm": "CaribbeanGospelTV.jm"}
+FREEEPG_TT = "https://free-epg.de/api/epg/tt.xml.gz"
+FREEEPG_IDS = {"TIN.tt": "TheIslamicNetwork.tt"}
 MTM = "https://www.mercyandtruth.tv/wp-admin/admin-ajax.php"
 JAMAICA = timezone(timedelta(hours=-5))
 FEED_IDS = {"TVJ": "TVJ.jm", "TVJ Sports Network": "TVJSportsNetwork.jm", "RETV": "RETV.jm"}
@@ -47,13 +50,17 @@ def from_feed(raw):
     return out
 
 
-def from_share(raw):
+def from_xmltv(raw, ids):
+    if raw[:2] == b"\x1f\x8b":
+        raw = gzip.decompress(raw)
     out = []
-    for p in ET.fromstring(gzip.decompress(raw)).iter("programme"):
-        cid = SHARE_IDS.get(p.get("channel"))
+    for p in ET.fromstring(raw).iter("programme"):
+        cid = ids.get(p.get("channel"))
         if cid:
             start, stop = (datetime.strptime(p.get(k), "%Y%m%d%H%M%S %z") for k in ("start", "stop"))
-            out.append((cid, start, stop, p.findtext("title") or CHANNELS[cid]))
+            title = (p.findtext("title") or "").strip()
+            if title not in SKIP | {"No Data"}:
+                out.append((cid, start, stop, title))
     return out
 
 
@@ -102,7 +109,8 @@ def main():
     if not items:
         sys.exit("No 1spotmedia listings found, so the last guide was kept.")
     # These sources are optional: keep going without them.
-    for name, load in (("JNN and Caribbean Gospel TV", lambda: from_share(get(SHARE))), ("MTM TV", from_mtm)):
+    for name, load in (("JNN and Caribbean Gospel TV", lambda: from_xmltv(get(SHARE), SHARE_IDS)), ("MTM TV", from_mtm),
+                       ("The Islamic Network", lambda: from_xmltv(get(FREEEPG_TT), FREEEPG_IDS))):
         try:
             items += load()
         except Exception as err:
