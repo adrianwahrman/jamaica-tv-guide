@@ -513,27 +513,6 @@
   <programme start="20261225030000 +0000" stop="20261225033000 +0000" channel="MercyandTruthMinistriesTelevision.jm">
     <title>The Physician Needs The Great Physician</title>
   </programme>
-  <programme start="20261221043000 +0000" stop="20261221050000 +0000" channel="RETV.jm">
-    <title>TEEN ACCELERATE-S02E05</title>
-  </programme>
-  <programme start="20261221050000 +0000" stop="20261221060000 +0000" channel="RETV.jm">
-    <title>VP RECORDS BUSY SIGNAL-PARTS OF THE PUZZLE</title>
-  </programme>
-  <programme start="20261221060000 +0000" stop="20261221070000 +0000" channel="RETV.jm">
-    <title>REGGAE CONVERSATIONS 2024-E03</title>
-  </programme>
-  <programme start="20261221070000 +0000" stop="20261221080000 +0000" channel="RETV.jm">
-    <title>PLAYLISTED VIDEOS 08.22-01</title>
-  </programme>
-  <programme start="20261221080000 +0000" stop="20261221090000 +0000" channel="RETV.jm">
-    <title>INTIMATE HIGHLIGHTS 2025</title>
-  </programme>
-  <programme start="20261221090000 +0000" stop="20261221110000 +0000" channel="RETV.jm">
-    <title>RED BULL DANCE YOUR STYLE 2025</title>
-  </programme>
-  <programme start="20261221110000 +0000" stop="20261221123000 +0000" channel="RETV.jm">
-    <title>SIZZLA IN CONCERT</title>
-  </programme>
   <programme start="20261221123000 +0000" stop="20261221133000 +0000" channel="RETV.jm">
     <title>VP RECORDS BUSY SIGNAL-PARTS OF THE PUZZLE</title>
   </programme>
@@ -630,25 +609,40 @@
   <programme start="20261222150000 +0000" stop="20261222170000 +0000" channel="RETV.jm">
     <title>SMILE JAMAICA-2026.12.22</title>
   </programme>
-  <programme start="20261221034500 +0000" stop="20261221095959 +0000" channel="TVJ.jm">
-    <title>Higher Praise Show 12</title>
+  <programme start="20261222170000 +0000" stop="20261222175500 +0000" channel="RETV.jm">
+    <title>FREEDOM-STREET-HIGHLIGHTS</title>
   </programme>
-  <programme start="20261221100000 +0000" stop="20261221100300 +0000" channel="TVJ.jm">
-    <title>NATIONAL ANTHEM</title>
+  <programme start="20261222175500 +0000" stop="20261222181000 +0000" channel="RETV.jm">
+    <title>PLAYLISTED 11.26 RG01</title>
   </programme>
-  <programme start="20261221100300 +0000" stop="20261221103000 +0000" channel="TVJ.jm">
-    <title>GENERATIONS LEGACY-S26E233</title>
+  <programme start="20261222181000 +0000" stop="20261222183500 +0000" channel="RETV.jm">
+    <title>CARNIVAL HIGHLIGHTS 2025 PART 1</title>
   </programme>
-  <programme start="20261221103000 +0000" stop="20261221110000 +0000" channel="TVJ.jm">
-    <title>WELL FIT WORKOUT-S01E07</title>
+  <programme start="20261222183500 +0000" stop="20261222190000 +0000" channel="RETV.jm">
+    <title>TEEN ACCELERATE-S02E07</title>
   </programme>
-  <programme start="20261221110000 +0000" stop="20261221125400 +0000" channel="TVJ.jm">
-    <title>SMILE JAMAICA LIVE</title>
+  <programme start="20261222190000 +0000" stop="20261222200000 +0000" channel="RETV.jm">
+    <title>ROMAIN VIRGO AND FRIENDS 2025</title>
   </programme>
-  <programme start="20261221125400 +0000" stop="20261221130000 +0000" channel="TVJ.jm">
-    <title>GATW-S40E20</title>
+  <programme start="20261222200000 +0000" stop="20261222223000 +0000" channel="RETV.jm">
+    <title>REGGAE GOLD AWARDS 2025 HIGHLIGHTS</title>
   </programme>
-  <programme start="20261221130000 +0000" stop="20261221133000 +0000" channel="TVJ.jm">
+  <programme start="20261222223000 +0000" stop="20261222230000 +0000" channel="RETV.jm">
+    <title>DREAM WEEKEND 2025 HIGHLIGHTS</title>
+  </programme>
+  <programme start="20261222230000 +0000" stop="20261223000000 +0000" channel="RETV.jm">
+    <title>VP RECORDS BUSY SIGNAL-PARTS OF THE PUZZLE</title>
+  </programme>
+  <programme start="20261223000000 +0000" stop="20261223005000 +0000" channel="RETV.jm">
+    <title>FREEDOM-STREET-HIGHLIGHTS</title>
+  </programme>
+  <programme start="20261223005000 +0000" stop="20261223010500 +0000" channel="RETV.jm">
+    <title>PLAYLISTED 04.21 RG06</title>
+  </programme>
+  <programme start="20261223010500 +0000" stop="20261223020000 +0000" channel="RETV.jm">
+    <title>REGGAE SUMFEST 2025 NIGHT 2 HIGHLIGHTS</title>
+  </programme>
+  <programme start="20261221130851 +0000" stop="20261221133000 +0000" channel="TVJ.jm">
     <title>WELL FIT CONVERSATIONS-S01E07</title>
   </programme>
   <programme start="20261221133000 +0000" stop="20261221133500 +0000" channel="TVJ.jm">
@@ -738,29 +732,119 @@
   <programme start="20261222040000 +0000" stop="20261222043000 +0000" channel="TVJ.jm">
     <title>Entertainment Report 2026 (RB)</title>
   </programme>
-  <programme start="20261221040000 +0000" stop="20261221052959 +0000" channel="TVJSportsNetwork.jm">
-    <title>Fight Night 2: Main Fight</title>
+  <programme start="20261222043000 +0000" stop="20261222061959 +0000" channel="TVJ.jm">
+    <title>Fame Frequency: Carnival</title>
   </programme>
-  <programme start="20261221053000 +0000" stop="20261221073000 +0000" channel="TVJSportsNetwork.jm">
-    <title>JPL FOOTBALL-MATCH 73-2026.11.23</title>
+  <programme start="20261222062000 +0000" stop="20261222080959 +0000" channel="TVJ.jm">
+    <title>Labour Day Concert</title>
   </programme>
-  <programme start="20261221073000 +0000" stop="20261221074459 +0000" channel="TVJSportsNetwork.jm">
-    <title>JAI pt. 4</title>
+  <programme start="20261222081000 +0000" stop="20261222083500 +0000" channel="TVJ.jm">
+    <title>CHRISTMAS CAROLS</title>
   </programme>
-  <programme start="20261221074500 +0000" stop="20261221081500 +0000" channel="TVJSportsNetwork.jm">
-    <title>On The Sideline-ALIA ATKINSON</title>
+  <programme start="20261222083500 +0000" stop="20261222090500 +0000" channel="TVJ.jm">
+    <title>Jamaica Magazine 2026 (RB)</title>
   </programme>
-  <programme start="20261221081500 +0000" stop="20261221091500 +0000" channel="TVJSportsNetwork.jm">
-    <title>JAAA NATIONAL CHAMPS 2026-DAY 1 HIGHLIGHTS</title>
+  <programme start="20261222090500 +0000" stop="20261222100000 +0000" channel="TVJ.jm">
+    <title>Prime Time News (RB)</title>
   </programme>
-  <programme start="20261221091500 +0000" stop="20261221105959 +0000" channel="TVJSportsNetwork.jm">
-    <title>JAI pt. 1</title>
+  <programme start="20261222100000 +0000" stop="20261222100300 +0000" channel="TVJ.jm">
+    <title>NATIONAL ANTHEM</title>
   </programme>
-  <programme start="20261221110000 +0000" stop="20261221124459 +0000" channel="TVJSportsNetwork.jm">
-    <title>JAI pt. 2</title>
+  <programme start="20261222100300 +0000" stop="20261222103000 +0000" channel="TVJ.jm">
+    <title>Universal Church for the Kingdom of God</title>
   </programme>
-  <programme start="20261221124500 +0000" stop="20261221125959 +0000" channel="TVJSportsNetwork.jm">
-    <title>JAI pt. 3</title>
+  <programme start="20261222103000 +0000" stop="20261222110000 +0000" channel="TVJ.jm">
+    <title>GENERATIONS LEGACY-S26E234</title>
+  </programme>
+  <programme start="20261222110000 +0000" stop="20261222125400 +0000" channel="TVJ.jm">
+    <title>SMILE JAMAICA LIVE</title>
+  </programme>
+  <programme start="20261222125400 +0000" stop="20261222130000 +0000" channel="TVJ.jm">
+    <title>GATW-S40E22</title>
+  </programme>
+  <programme start="20261222130000 +0000" stop="20261222133000 +0000" channel="TVJ.jm">
+    <title>TAILORED FOR TASTE-S01E07</title>
+  </programme>
+  <programme start="20261222133000 +0000" stop="20261222133500 +0000" channel="TVJ.jm">
+    <title>Lotto Draw</title>
+  </programme>
+  <programme start="20261222133500 +0000" stop="20261222140459 +0000" channel="TVJ.jm">
+    <title>Jamaica Magazine</title>
+  </programme>
+  <programme start="20261222140500 +0000" stop="20261222143300 +0000" channel="TVJ.jm">
+    <title>Hill an Gully Ride-2026.12.20</title>
+  </programme>
+  <programme start="20261222143300 +0000" stop="20261222150500 +0000" channel="TVJ.jm">
+    <title>PROFILE-S2026E50</title>
+  </programme>
+  <programme start="20261222150500 +0000" stop="20261222152959 +0000" channel="TVJ.jm">
+    <title>Caribbean Medical</title>
+  </programme>
+  <programme start="20261222153000 +0000" stop="20261222153500 +0000" channel="TVJ.jm">
+    <title>Lotto Draw</title>
+  </programme>
+  <programme start="20261222153500 +0000" stop="20261222160500 +0000" channel="TVJ.jm">
+    <title>A THOUSAND CHRISTMAS SMILES 2026</title>
+  </programme>
+  <programme start="20261222160500 +0000" stop="20261222161000 +0000" channel="TVJ.jm">
+    <title>Christmas Carols-JOMO PANIS ANGELICUS</title>
+  </programme>
+  <programme start="20261222161000 +0000" stop="20261222161500 +0000" channel="TVJ.jm">
+    <title>Christmas Carols-MICONIANS HAVE A CHRISTMAS</title>
+  </programme>
+  <programme start="20261222161500 +0000" stop="20261222162400 +0000" channel="TVJ.jm">
+    <title>JAMAICAN TINGS-SORREL</title>
+  </programme>
+  <programme start="20261222162400 +0000" stop="20261222165359 +0000" channel="TVJ.jm">
+    <title>Centrally Speaking</title>
+  </programme>
+  <programme start="20261222165400 +0000" stop="20261222170000 +0000" channel="TVJ.jm">
+    <title>GATW - 40</title>
+  </programme>
+  <programme start="20261222170000 +0000" stop="20261222173000 +0000" channel="TVJ.jm">
+    <title>Midday News</title>
+  </programme>
+  <programme start="20261222173000 +0000" stop="20261222180000 +0000" channel="TVJ.jm">
+    <title>GENERATIONS LEGACY-S26E234</title>
+  </programme>
+  <programme start="20261222180000 +0000" stop="20261222180500 +0000" channel="TVJ.jm">
+    <title>Lotto Draw</title>
+  </programme>
+  <programme start="20261222180500 +0000" stop="20261222190000 +0000" channel="TVJ.jm">
+    <title>Daytime Live</title>
+  </programme>
+  <programme start="20261222190000 +0000" stop="20261222200000 +0000" channel="TVJ.jm">
+    <title>KEEP SMILING JAMAICA-2026.12.22</title>
+  </programme>
+  <programme start="20261222200000 +0000" stop="20261222200200 +0000" channel="TVJ.jm">
+    <title>Lotto Draw</title>
+  </programme>
+  <programme start="20261222200200 +0000" stop="20261222202959 +0000" channel="TVJ.jm">
+    <title>Watch N Win E05</title>
+  </programme>
+  <programme start="20261222203000 +0000" stop="20261222205959 +0000" channel="TVJ.jm">
+    <title>Watch N Win E06</title>
+  </programme>
+  <programme start="20261222210000 +0000" stop="20261222212959 +0000" channel="TVJ.jm">
+    <title>Watch N Win E07</title>
+  </programme>
+  <programme start="20261222213000 +0000" stop="20261222215959 +0000" channel="TVJ.jm">
+    <title>Get Moving Kids: Dance Workout</title>
+  </programme>
+  <programme start="20261222220000 +0000" stop="20261222220500 +0000" channel="TVJ.jm">
+    <title>Lotto Draw</title>
+  </programme>
+  <programme start="20261222220500 +0000" stop="20261222223500 +0000" channel="TVJ.jm">
+    <title>Jamaica Magazine 2026</title>
+  </programme>
+  <programme start="20261222223500 +0000" stop="20261222232959 +0000" channel="TVJ.jm">
+    <title>Journey to the Past pt. 3</title>
+  </programme>
+  <programme start="20261222233000 +0000" stop="20261223000000 +0000" channel="TVJ.jm">
+    <title>MOJ DEBATE SERIES-S2026E02</title>
+  </programme>
+  <programme start="20261223000000 +0000" stop="20261223010851 +0000" channel="TVJ.jm">
+    <title>Prime Time News</title>
   </programme>
   <programme start="20261221130000 +0000" stop="20261221135959 +0000" channel="TVJSportsNetwork.jm">
     <title>RACKSTAR POOL TOURNAMENT 1</title>
@@ -798,8 +882,59 @@
   <programme start="20261222030000 +0000" stop="20261222035959 +0000" channel="TVJSportsNetwork.jm">
     <title>Losing It E12</title>
   </programme>
-  <programme start="20261221000000 +0000" stop="20261221013000 +0000" channel="TheIslamicNetwork.tt">
-    <title>Osman Turkish Series</title>
+  <programme start="20261222040000 +0000" stop="20261222045959 +0000" channel="TVJSportsNetwork.jm">
+    <title>Fight Night 2: Amateur</title>
+  </programme>
+  <programme start="20261222050000 +0000" stop="20261222062959 +0000" channel="TVJSportsNetwork.jm">
+    <title>Diamond Mile Part A</title>
+  </programme>
+  <programme start="20261222063000 +0000" stop="20261222082959 +0000" channel="TVJSportsNetwork.jm">
+    <title>Diamond Mile Part B</title>
+  </programme>
+  <programme start="20261222083000 +0000" stop="20261222093000 +0000" channel="TVJSportsNetwork.jm">
+    <title>ISSA BOYS AND GIRLS CHAMPS 2026 HIGHLIGHTS DAY 1</title>
+  </programme>
+  <programme start="20261222093000 +0000" stop="20261222103000 +0000" channel="TVJSportsNetwork.jm">
+    <title>ISSA BOYS AND GIRLS CHAMPS 2026 HIGHLIGHTS DAY 2</title>
+  </programme>
+  <programme start="20261222103000 +0000" stop="20261222110000 +0000" channel="TVJSportsNetwork.jm">
+    <title>ON THE SIDELINE-SANYA RICHARDS</title>
+  </programme>
+  <programme start="20261222110000 +0000" stop="20261222115959 +0000" channel="TVJSportsNetwork.jm">
+    <title>Losing It Episode 12- Throwback Challenges</title>
+  </programme>
+  <programme start="20261222120000 +0000" stop="20261222135959 +0000" channel="TVJSportsNetwork.jm">
+    <title>Diamond Mile Part A</title>
+  </programme>
+  <programme start="20261222140000 +0000" stop="20261222160000 +0000" channel="TVJSportsNetwork.jm">
+    <title>GIBSON MCCOOK RELAYS 2026 HIGHLIGHTS</title>
+  </programme>
+  <programme start="20261222160000 +0000" stop="20261222172959 +0000" channel="TVJSportsNetwork.jm">
+    <title>Diamond Mile Part B</title>
+  </programme>
+  <programme start="20261222173000 +0000" stop="20261222192959 +0000" channel="TVJSportsNetwork.jm">
+    <title>T20 Cricket: Tacky High School vs Clarendon College</title>
+  </programme>
+  <programme start="20261222193000 +0000" stop="20261222203000 +0000" channel="TVJSportsNetwork.jm">
+    <title>ISSA BOYS AND GIRLS CHAMPS 2026 HIGHLIGHTS DAY 1</title>
+  </programme>
+  <programme start="20261222203000 +0000" stop="20261222213000 +0000" channel="TVJSportsNetwork.jm">
+    <title>ISSA BOYS AND GIRLS CHAMPS 2026 HIGHLIGHTS DAY 2</title>
+  </programme>
+  <programme start="20261222213000 +0000" stop="20261222220000 +0000" channel="TVJSportsNetwork.jm">
+    <title>ON THE SIDELINE-ANDRE BLAKE</title>
+  </programme>
+  <programme start="20261222220000 +0000" stop="20261222225959 +0000" channel="TVJSportsNetwork.jm">
+    <title>RACKSTAR POOL TOURNAMENT 1</title>
+  </programme>
+  <programme start="20261222230000 +0000" stop="20261222235959 +0000" channel="TVJSportsNetwork.jm">
+    <title>RACKSTAR POOL TOURNAMENT 2</title>
+  </programme>
+  <programme start="20261223000000 +0000" stop="20261223005959 +0000" channel="TVJSportsNetwork.jm">
+    <title>RACKSTAR POOL TOURNAMENT 3</title>
+  </programme>
+  <programme start="20261223010000 +0000" stop="20261223015959 +0000" channel="TVJSportsNetwork.jm">
+    <title>RACKSTAR POOL TOURNAMENT 4</title>
   </programme>
   <programme start="20261221013000 +0000" stop="20261221023000 +0000" channel="TheIslamicNetwork.tt">
     <title>Shaykh Faisal Lecture</title>
