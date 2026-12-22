@@ -417,18 +417,6 @@
   <programme start="20261225030000 +0000" stop="20261225033000 +0000" channel="MercyandTruthMinistriesTelevision.jm">
     <title>The Physician Needs The Great Physician</title>
   </programme>
-  <programme start="20261221230000 +0000" stop="20261222003000 +0000" channel="RETV.jm">
-    <title>DENNIS BROWN DOCUMENTARY 2026</title>
-  </programme>
-  <programme start="20261222003000 +0000" stop="20261222010000 +0000" channel="RETV.jm">
-    <title>DREAM WEEKEND 2025 HIGHLIGHTS</title>
-  </programme>
-  <programme start="20261222010000 +0000" stop="20261222013000 +0000" channel="RETV.jm">
-    <title>CARNIVAL HIGHLIGHTS 2025 PART 2</title>
-  </programme>
-  <programme start="20261222013000 +0000" stop="20261222020000 +0000" channel="RETV.jm">
-    <title>DAYBREAK-UMBRELLA BRUNCH-MILK AND HONEY</title>
-  </programme>
   <programme start="20261222020000 +0000" stop="20261222030000 +0000" channel="RETV.jm">
     <title>ROMAIN VIRGO AND FRIENDS 2025</title>
   </programme>
@@ -540,22 +528,19 @@
   <programme start="20261223110000 +0000" stop="20261223120000 +0000" channel="RETV.jm">
     <title>VP RECORDS BUSY SIGNAL-PARTS OF THE PUZZLE</title>
   </programme>
-  <programme start="20261221230119 +0000" stop="20261222000000 +0000" channel="TVJ.jm">
-    <title>JAMAICA PREMEIR LEAGUE FOOTBALL 2026</title>
+  <programme start="20261223120000 +0000" stop="20261223125000 +0000" channel="RETV.jm">
+    <title>FREEDOM-STREET-HIGHLIGHTS</title>
   </programme>
-  <programme start="20261222000000 +0000" stop="20261222005400 +0000" channel="TVJ.jm">
-    <title>Prime Time News REC-2026.12.21</title>
+  <programme start="20261223125000 +0000" stop="20261223130500 +0000" channel="RETV.jm">
+    <title>PLAYLISTED 04.21 RG06</title>
   </programme>
-  <programme start="20261222005400 +0000" stop="20261222010000 +0000" channel="TVJ.jm">
-    <title>GATW-S40E21</title>
+  <programme start="20261223130500 +0000" stop="20261223140000 +0000" channel="RETV.jm">
+    <title>REGGAE SUMFEST 2025 NIGHT 2 HIGHLIGHTS</title>
   </programme>
-  <programme start="20261222010000 +0000" stop="20261222012500 +0000" channel="TVJ.jm">
-    <title>JAMAICA PREMEIR LEAGUE FOOTBALL 2026</title>
+  <programme start="20261223140000 +0000" stop="20261223150000 +0000" channel="RETV.jm">
+    <title>REGGAE SUMFEST 2025 NIGHT 1 HIGHLIGHTS</title>
   </programme>
-  <programme start="20261222012500 +0000" stop="20261222013000 +0000" channel="TVJ.jm">
-    <title>Lotto Draw</title>
-  </programme>
-  <programme start="20261222013000 +0000" stop="20261222030000 +0000" channel="TVJ.jm">
+  <programme start="20261222020118 +0000" stop="20261222030000 +0000" channel="TVJ.jm">
     <title>JAMAICA PREMEIR LEAGUE FOOTBALL 2026</title>
   </programme>
   <programme start="20261222030000 +0000" stop="20261222032959 +0000" channel="TVJ.jm">
@@ -699,13 +684,7 @@
   <programme start="20261223033300 +0000" stop="20261223042959 +0000" channel="TVJ.jm">
     <title>Candid With� SSP Lindsay</title>
   </programme>
-  <programme start="20261221230119 +0000" stop="20261222000000 +0000" channel="TVJSportsNetwork.jm">
-    <title>JPL FOOTBALL-MATCH 1-2026.11.30-REC</title>
-  </programme>
-  <programme start="20261222000000 +0000" stop="20261222005959 +0000" channel="TVJSportsNetwork.jm">
-    <title>Losing It E11</title>
-  </programme>
-  <programme start="20261222010000 +0000" stop="20261222030000 +0000" channel="TVJSportsNetwork.jm">
+  <programme start="20261222020118 +0000" stop="20261222030000 +0000" channel="TVJSportsNetwork.jm">
     <title>JPL FOOTBALL-MATCH 02-2026.11.30-REC</title>
   </programme>
   <programme start="20261222030000 +0000" stop="20261222035959 +0000" channel="TVJSportsNetwork.jm">
