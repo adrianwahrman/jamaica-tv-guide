@@ -426,18 +426,6 @@
   <programme start="20261225030000 +0000" stop="20261225033000 +0000" channel="MercyandTruthMinistriesTelevision.jm">
     <title>The Physician Needs The Great Physician</title>
   </programme>
-  <programme start="20261222230000 +0000" stop="20261223000000 +0000" channel="RETV.jm">
-    <title>VP RECORDS BUSY SIGNAL-PARTS OF THE PUZZLE</title>
-  </programme>
-  <programme start="20261223000000 +0000" stop="20261223005000 +0000" channel="RETV.jm">
-    <title>FREEDOM-STREET-HIGHLIGHTS</title>
-  </programme>
-  <programme start="20261223005000 +0000" stop="20261223010500 +0000" channel="RETV.jm">
-    <title>PLAYLISTED 04.21 RG06</title>
-  </programme>
-  <programme start="20261223010500 +0000" stop="20261223020000 +0000" channel="RETV.jm">
-    <title>REGGAE SUMFEST 2025 NIGHT 2 HIGHLIGHTS</title>
-  </programme>
   <programme start="20261223020000 +0000" stop="20261223030000 +0000" channel="RETV.jm">
     <title>VP RECORDS-TRIBUTE TO BOB ANDY 2023</title>
   </programme>
@@ -552,23 +540,17 @@
   <programme start="20261224110000 +0000" stop="20261224120000 +0000" channel="RETV.jm">
     <title>VP RECORDS BUSY SIGNAL-PARTS OF THE PUZZLE</title>
   </programme>
-  <programme start="20261222233000 +0000" stop="20261223000000 +0000" channel="TVJ.jm">
-    <title>MOJ DEBATE SERIES-S2026E02</title>
+  <programme start="20261224120000 +0000" stop="20261224123000 +0000" channel="RETV.jm">
+    <title>TEEN ACCELERATE-S02E08</title>
   </programme>
-  <programme start="20261223000000 +0000" stop="20261223011900 +0000" channel="TVJ.jm">
-    <title>Prime Time News</title>
+  <programme start="20261224123000 +0000" stop="20261224130000 +0000" channel="RETV.jm">
+    <title>CARNIVAL HIGHLIGHTS 2025 PART 2</title>
   </programme>
-  <programme start="20261223011900 +0000" stop="20261223012500 +0000" channel="TVJ.jm">
-    <title>GATW - 40</title>
+  <programme start="20261224130000 +0000" stop="20261224140000 +0000" channel="RETV.jm">
+    <title>REGGAE CONVERSATIONS 2025-E02</title>
   </programme>
-  <programme start="20261223012500 +0000" stop="20261223013300 +0000" channel="TVJ.jm">
-    <title>Lotto Draw</title>
-  </programme>
-  <programme start="20261223013300 +0000" stop="20261223020300 +0000" channel="TVJ.jm">
-    <title>ATS CHRISTMAS SPECIAL 2026</title>
-  </programme>
-  <programme start="20261223020300 +0000" stop="20261223023300 +0000" channel="TVJ.jm">
-    <title>TIS THE SEASON-S02E02</title>
+  <programme start="20261224140000 +0000" stop="20261224150000 +0000" channel="RETV.jm">
+    <title>INTIMATE HIGHLIGHTS 2025</title>
   </programme>
   <programme start="20261223023300 +0000" stop="20261223033259 +0000" channel="TVJ.jm">
     <title>Mission Catwalk E01</title>
@@ -693,16 +675,7 @@
   <programme start="20261224040000 +0000" stop="20261224043000 +0000" channel="TVJ.jm">
     <title>Intense 2026 (RB)</title>
   </programme>
-  <programme start="20261222230000 +0000" stop="20261222235959 +0000" channel="TVJSportsNetwork.jm">
-    <title>RACKSTAR POOL TOURNAMENT 2</title>
-  </programme>
-  <programme start="20261223000000 +0000" stop="20261223005959 +0000" channel="TVJSportsNetwork.jm">
-    <title>RACKSTAR POOL TOURNAMENT 3</title>
-  </programme>
-  <programme start="20261223010000 +0000" stop="20261223015959 +0000" channel="TVJSportsNetwork.jm">
-    <title>RACKSTAR POOL TOURNAMENT 4</title>
-  </programme>
-  <programme start="20261223020000 +0000" stop="20261223040000 +0000" channel="TVJSportsNetwork.jm">
+  <programme start="20261223020118 +0000" stop="20261223040000 +0000" channel="TVJSportsNetwork.jm">
     <title>GIBSON MCCOOK RELAYS 2026 HIGHLIGHTS</title>
   </programme>
   <programme start="20261223040000 +0000" stop="20261223052959 +0000" channel="TVJSportsNetwork.jm">
