@@ -402,21 +402,6 @@
   <programme start="20261228013000 +0000" stop="20261228020000 +0000" channel="MercyandTruthMinistriesTelevision.jm">
     <title>Sip N Chat</title>
   </programme>
-  <programme start="20261223191500 +0000" stop="20261223200000 +0000" channel="RETV.jm">
-    <title>REGGAE SUMFEST 2025 NIGHT 1 HIGHLIGHTS</title>
-  </programme>
-  <programme start="20261223200000 +0000" stop="20261223220000 +0000" channel="RETV.jm">
-    <title>RED BULL DANCE YOUR STYLE 2025</title>
-  </programme>
-  <programme start="20261223220000 +0000" stop="20261223223000 +0000" channel="RETV.jm">
-    <title>JUSS BUSS-WEH YUH KNOW BOUT DANCEHALL S02</title>
-  </programme>
-  <programme start="20261223223000 +0000" stop="20261223224500 +0000" channel="RETV.jm">
-    <title>PLAYLISTED 06.23 RG01</title>
-  </programme>
-  <programme start="20261223224500 +0000" stop="20261223230000 +0000" channel="RETV.jm">
-    <title>PLAYLISTED-01.22-10</title>
-  </programme>
   <programme start="20261223230000 +0000" stop="20261224000000 +0000" channel="RETV.jm">
     <title>VP RECORDS BUSY SIGNAL-PARTS OF THE PUZZLE</title>
   </programme>
@@ -525,32 +510,20 @@
   <programme start="20261225070500 +0000" stop="20261225080000 +0000" channel="RETV.jm">
     <title>REGGAE SUMFEST PLAYLISTED NIGHT 2-2024</title>
   </programme>
-  <programme start="20261223190118 +0000" stop="20261223200000 +0000" channel="TVJ.jm">
-    <title>KEEP SMILING JAMAICA-2026.12.23</title>
+  <programme start="20261225080000 +0000" stop="20261225083000 +0000" channel="RETV.jm">
+    <title>DAYBREAK-UMBRELLA BRUNCH-MILK AND HONEY</title>
   </programme>
-  <programme start="20261223200000 +0000" stop="20261223200200 +0000" channel="TVJ.jm">
-    <title>Lotto Draw</title>
+  <programme start="20261225083000 +0000" stop="20261225090000 +0000" channel="RETV.jm">
+    <title>CARNIVAL HIGHLIGHTS 2025 PART 2</title>
   </programme>
-  <programme start="20261223200200 +0000" stop="20261223202959 +0000" channel="TVJ.jm">
-    <title>Watch N Win E05</title>
+  <programme start="20261225090000 +0000" stop="20261225100000 +0000" channel="RETV.jm">
+    <title>REGGAE SUMFEST 2025 NIGHT 2 HIGHLIGHTS</title>
   </programme>
-  <programme start="20261223203000 +0000" stop="20261223205959 +0000" channel="TVJ.jm">
-    <title>Watch N Win E06</title>
+  <programme start="20261225100000 +0000" stop="20261225110000 +0000" channel="RETV.jm">
+    <title>VP RECORDS BUSY SIGNAL-PARTS OF THE PUZZLE</title>
   </programme>
-  <programme start="20261223210000 +0000" stop="20261223212959 +0000" channel="TVJ.jm">
-    <title>Watch N Win E07</title>
-  </programme>
-  <programme start="20261223213000 +0000" stop="20261223220000 +0000" channel="TVJ.jm">
-    <title>CTHINK DEBATE SERIES-E11</title>
-  </programme>
-  <programme start="20261223220000 +0000" stop="20261223220500 +0000" channel="TVJ.jm">
-    <title>Lotto Draw</title>
-  </programme>
-  <programme start="20261223220500 +0000" stop="20261223223500 +0000" channel="TVJ.jm">
-    <title>Jamaica Magazine 2026</title>
-  </programme>
-  <programme start="20261223223500 +0000" stop="20261223232959 +0000" channel="TVJ.jm">
-    <title>Candid With� SSP Lindsay</title>
+  <programme start="20261225110000 +0000" stop="20261225120000 +0000" channel="RETV.jm">
+    <title>REGGAE SUMFEST PLAYLISTED NIGHT 2-2024</title>
   </programme>
   <programme start="20261223233000 +0000" stop="20261223235959 +0000" channel="TVJ.jm">
     <title>Profile rb</title>
@@ -687,15 +660,6 @@
   <programme start="20261225040000 +0000" stop="20261225042959 +0000" channel="TVJ.jm">
     <title>Profile rb</title>
   </programme>
-  <programme start="20261223190118 +0000" stop="20261223203000 +0000" channel="TVJSportsNetwork.jm">
-    <title>GIBSON MCCOOK RELAYS 2026 HIGHLIGHTS</title>
-  </programme>
-  <programme start="20261223203000 +0000" stop="20261223210000 +0000" channel="TVJSportsNetwork.jm">
-    <title>ON THE SIDELINES-TYSON GAY</title>
-  </programme>
-  <programme start="20261223210000 +0000" stop="20261223230000 +0000" channel="TVJSportsNetwork.jm">
-    <title>HORIZON NETBALL SERIES 2026.11.22-MEN</title>
-  </programme>
   <programme start="20261223230000 +0000" stop="20261224005959 +0000" channel="TVJSportsNetwork.jm">
     <title>Diamond Mile Part B</title>
   </programme>
@@ -764,81 +728,6 @@
   </programme>
   <programme start="20261225020000 +0000" stop="20261225043959 +0000" channel="TVJSportsNetwork.jm">
     <title>T20 Cricket: Tacky High School vs Clarendon College</title>
-  </programme>
-  <programme start="20261223010000 +0000" stop="20261223020000 +0000" channel="TheIslamicNetwork.tt">
-    <title>Sacred Knowledge</title>
-  </programme>
-  <programme start="20261223020000 +0000" stop="20261223030000 +0000" channel="TheIslamicNetwork.tt">
-    <title>Shaykh Faisal Lecture</title>
-  </programme>
-  <programme start="20261223030000 +0000" stop="20261223090400 +0000" channel="TheIslamicNetwork.tt">
-    <title>IBN Nightly Lectures</title>
-  </programme>
-  <programme start="20261223090400 +0000" stop="20261223091500 +0000" channel="TheIslamicNetwork.tt">
-    <title>Fajr Adhaan</title>
-  </programme>
-  <programme start="20261223091500 +0000" stop="20261223100000 +0000" channel="TheIslamicNetwork.tt">
-    <title>Juz</title>
-  </programme>
-  <programme start="20261223100000 +0000" stop="20261223113000 +0000" channel="TheIslamicNetwork.tt">
-    <title>Shaykh Faisal Lecture</title>
-  </programme>
-  <programme start="20261223113000 +0000" stop="20261223123000 +0000" channel="TheIslamicNetwork.tt">
-    <title>Rhythms of the World</title>
-  </programme>
-  <programme start="20261223123000 +0000" stop="20261223133000 +0000" channel="TheIslamicNetwork.tt">
-    <title>Children Programme</title>
-  </programme>
-  <programme start="20261223133000 +0000" stop="20261223143000 +0000" channel="TheIslamicNetwork.tt">
-    <title>Children Programme</title>
-  </programme>
-  <programme start="20261223143000 +0000" stop="20261223150000 +0000" channel="TheIslamicNetwork.tt">
-    <title>Children Programme</title>
-  </programme>
-  <programme start="20261223150000 +0000" stop="20261223153000 +0000" channel="TheIslamicNetwork.tt">
-    <title>Mufti Menk</title>
-  </programme>
-  <programme start="20261223153000 +0000" stop="20261223160000 +0000" channel="TheIslamicNetwork.tt">
-    <title>Recitation of Al Qur'an</title>
-  </programme>
-  <programme start="20261223160000 +0000" stop="20261223163000 +0000" channel="TheIslamicNetwork.tt">
-    <title>Honest Tea Talk</title>
-  </programme>
-  <programme start="20261223163000 +0000" stop="20261223164500 +0000" channel="TheIslamicNetwork.tt">
-    <title>The Kitchen</title>
-  </programme>
-  <programme start="20261223164500 +0000" stop="20261223170000 +0000" channel="TheIslamicNetwork.tt">
-    <title>Zuhr Adhaan</title>
-  </programme>
-  <programme start="20261223170000 +0000" stop="20261223190000 +0000" channel="TheIslamicNetwork.tt">
-    <title>The First's-Omar Sulaiman</title>
-  </programme>
-  <programme start="20261223190000 +0000" stop="20261223193000 +0000" channel="TheIslamicNetwork.tt">
-    <title>Islamic Nasheeds</title>
-  </programme>
-  <programme start="20261223193000 +0000" stop="20261223200000 +0000" channel="TheIslamicNetwork.tt">
-    <title>Children Programme</title>
-  </programme>
-  <programme start="20261223200000 +0000" stop="20261223204500 +0000" channel="TheIslamicNetwork.tt">
-    <title>I.B.N. Lecture</title>
-  </programme>
-  <programme start="20261223204500 +0000" stop="20261223210000 +0000" channel="TheIslamicNetwork.tt">
-    <title>Asr Adhaan</title>
-  </programme>
-  <programme start="20261223210000 +0000" stop="20261223215300 +0000" channel="TheIslamicNetwork.tt">
-    <title>I.B.N. Lecture</title>
-  </programme>
-  <programme start="20261223215300 +0000" stop="20261223220000 +0000" channel="TheIslamicNetwork.tt">
-    <title>Maghrib Adhaan</title>
-  </programme>
-  <programme start="20261223220000 +0000" stop="20261223230000 +0000" channel="TheIslamicNetwork.tt">
-    <title>I.B.N Top 8 Countdown</title>
-  </programme>
-  <programme start="20261223230000 +0000" stop="20261223234500 +0000" channel="TheIslamicNetwork.tt">
-    <title>Mehmed: Fetihler Sultani</title>
-  </programme>
-  <programme start="20261223234500 +0000" stop="20261224000000 +0000" channel="TheIslamicNetwork.tt">
-    <title>Isha Adhaan</title>
   </programme>
   <programme start="20261224000000 +0000" stop="20261224010000 +0000" channel="TheIslamicNetwork.tt">
     <title>The Dawah Show With Mirza</title>
@@ -1276,6 +1165,84 @@
     <title>Mehmed: Fetihler Sultani</title>
   </programme>
   <programme start="20261229234500 +0000" stop="20261230000000 +0000" channel="TheIslamicNetwork.tt">
+    <title>Isha Adhaan</title>
+  </programme>
+  <programme start="20261230000000 +0000" stop="20261230010000 +0000" channel="TheIslamicNetwork.tt">
+    <title>Doctor in the House</title>
+  </programme>
+  <programme start="20261230010000 +0000" stop="20261230020000 +0000" channel="TheIslamicNetwork.tt">
+    <title>Sacred Knowledge</title>
+  </programme>
+  <programme start="20261230020000 +0000" stop="20261230030000 +0000" channel="TheIslamicNetwork.tt">
+    <title>Shaykh Faisal Lecture</title>
+  </programme>
+  <programme start="20261230030000 +0000" stop="20261230090800 +0000" channel="TheIslamicNetwork.tt">
+    <title>IBN Nightly Lectures</title>
+  </programme>
+  <programme start="20261230090800 +0000" stop="20261230092000 +0000" channel="TheIslamicNetwork.tt">
+    <title>Fajr Adhaan</title>
+  </programme>
+  <programme start="20261230092000 +0000" stop="20261230100000 +0000" channel="TheIslamicNetwork.tt">
+    <title>Juz</title>
+  </programme>
+  <programme start="20261230100000 +0000" stop="20261230113000 +0000" channel="TheIslamicNetwork.tt">
+    <title>Shaykh Faisal Lecture</title>
+  </programme>
+  <programme start="20261230113000 +0000" stop="20261230123000 +0000" channel="TheIslamicNetwork.tt">
+    <title>Rhythms of the World</title>
+  </programme>
+  <programme start="20261230123000 +0000" stop="20261230133000 +0000" channel="TheIslamicNetwork.tt">
+    <title>Children Programme</title>
+  </programme>
+  <programme start="20261230133000 +0000" stop="20261230143000 +0000" channel="TheIslamicNetwork.tt">
+    <title>Children Programme</title>
+  </programme>
+  <programme start="20261230143000 +0000" stop="20261230150000 +0000" channel="TheIslamicNetwork.tt">
+    <title>Children Programme</title>
+  </programme>
+  <programme start="20261230150000 +0000" stop="20261230153000 +0000" channel="TheIslamicNetwork.tt">
+    <title>Mufti Menk</title>
+  </programme>
+  <programme start="20261230153000 +0000" stop="20261230160000 +0000" channel="TheIslamicNetwork.tt">
+    <title>Recitation of Al Qur'an</title>
+  </programme>
+  <programme start="20261230160000 +0000" stop="20261230163000 +0000" channel="TheIslamicNetwork.tt">
+    <title>Honest Tea Talk</title>
+  </programme>
+  <programme start="20261230163000 +0000" stop="20261230164500 +0000" channel="TheIslamicNetwork.tt">
+    <title>The Kitchen</title>
+  </programme>
+  <programme start="20261230164500 +0000" stop="20261230170000 +0000" channel="TheIslamicNetwork.tt">
+    <title>Zuhr Adhaan</title>
+  </programme>
+  <programme start="20261230170000 +0000" stop="20261230190000 +0000" channel="TheIslamicNetwork.tt">
+    <title>The First's-Omar Sulaiman</title>
+  </programme>
+  <programme start="20261230190000 +0000" stop="20261230193000 +0000" channel="TheIslamicNetwork.tt">
+    <title>Islamic Nasheeds</title>
+  </programme>
+  <programme start="20261230193000 +0000" stop="20261230200000 +0000" channel="TheIslamicNetwork.tt">
+    <title>Children Programme</title>
+  </programme>
+  <programme start="20261230200000 +0000" stop="20261230204500 +0000" channel="TheIslamicNetwork.tt">
+    <title>I.B.N. Lecture</title>
+  </programme>
+  <programme start="20261230204500 +0000" stop="20261230210000 +0000" channel="TheIslamicNetwork.tt">
+    <title>Asr Adhaan</title>
+  </programme>
+  <programme start="20261230210000 +0000" stop="20261230215700 +0000" channel="TheIslamicNetwork.tt">
+    <title>I.B.N. Lecture</title>
+  </programme>
+  <programme start="20261230215700 +0000" stop="20261230220000 +0000" channel="TheIslamicNetwork.tt">
+    <title>Maghrib Adhaan</title>
+  </programme>
+  <programme start="20261230220000 +0000" stop="20261230230000 +0000" channel="TheIslamicNetwork.tt">
+    <title>I.B.N Top 8 Countdown</title>
+  </programme>
+  <programme start="20261230230000 +0000" stop="20261230234500 +0000" channel="TheIslamicNetwork.tt">
+    <title>Mehmed: Fetihler Sultani</title>
+  </programme>
+  <programme start="20261230234500 +0000" stop="20261231000000 +0000" channel="TheIslamicNetwork.tt">
     <title>Isha Adhaan</title>
   </programme>
 </tv>
