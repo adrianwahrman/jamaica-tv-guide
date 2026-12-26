@@ -369,24 +369,6 @@
   <programme start="20261229030000 +0000" stop="20261229033000 +0000" channel="MercyandTruthMinistriesTelevision.jm">
     <title>Kencot Christian Fellowship</title>
   </programme>
-  <programme start="20261225190000 +0000" stop="20261225200000 +0000" channel="RETV.jm">
-    <title>INTIMATE HIGHLIGHTS 2025</title>
-  </programme>
-  <programme start="20261225200000 +0000" stop="20261225210000 +0000" channel="RETV.jm">
-    <title>VP RECORDS-TRIBUTE TO BOB ANDY 2023</title>
-  </programme>
-  <programme start="20261225210000 +0000" stop="20261225211500 +0000" channel="RETV.jm">
-    <title>PLAYLISTED 06.23 RG01</title>
-  </programme>
-  <programme start="20261225211500 +0000" stop="20261225213000 +0000" channel="RETV.jm">
-    <title>BEYOND THE MUSIC-VALIANT</title>
-  </programme>
-  <programme start="20261225213000 +0000" stop="20261225220000 +0000" channel="RETV.jm">
-    <title>DAYBREAK-UMBRELLA BRUNCH-MILK AND HONEY</title>
-  </programme>
-  <programme start="20261225220000 +0000" stop="20261225230000 +0000" channel="RETV.jm">
-    <title>REGGAE SUMFEST PLAYLISTED NIGHT 2-2024</title>
-  </programme>
   <programme start="20261225230000 +0000" stop="20261226010000 +0000" channel="RETV.jm">
     <title>RED BULL DANCE YOUR STYLE 2025</title>
   </programme>
@@ -498,16 +480,16 @@
   <programme start="20261227070000 +0000" stop="20261227080000 +0000" channel="RETV.jm">
     <title>PLAYLISTED VIDEOS 08.22-01</title>
   </programme>
-  <programme start="20261225190118 +0000" stop="20261225200000 +0000" channel="TVJ.jm">
-    <title>KEEP SMILING JAMAICA</title>
+  <programme start="20261227080000 +0000" stop="20261227100000 +0000" channel="RETV.jm">
+    <title>RED BULL DANCE YOUR STYLE 2025</title>
   </programme>
-  <programme start="20261225200000 +0000" stop="20261225205959 +0000" channel="TVJ.jm">
-    <title>Smile In The Yard</title>
+  <programme start="20261227100000 +0000" stop="20261227110000 +0000" channel="RETV.jm">
+    <title>UNPLUGGED-KEVIN DOWNSWELL 2016</title>
   </programme>
-  <programme start="20261225210000 +0000" stop="20261225215959 +0000" channel="TVJ.jm">
-    <title>Journey to the Past pt. 3</title>
+  <programme start="20261227110000 +0000" stop="20261227120000 +0000" channel="RETV.jm">
+    <title>UNPLUGGED-ETANA</title>
   </programme>
-  <programme start="20261225220000 +0000" stop="20261226000000 +0000" channel="TVJ.jm">
+  <programme start="20261225230119 +0000" stop="20261226000000 +0000" channel="TVJ.jm">
     <title>A CHRISTMAS CAROL</title>
   </programme>
   <programme start="20261226000000 +0000" stop="20261226005400 +0000" channel="TVJ.jm">
@@ -653,21 +635,6 @@
   </programme>
   <programme start="20261227040000 +0000" stop="20261227043000 +0000" channel="TVJ.jm">
     <title>From This Rock 2022</title>
-  </programme>
-  <programme start="20261225190119 +0000" stop="20261225193000 +0000" channel="TVJSportsNetwork.jm">
-    <title>JPL FOOTBALL-MATCH 52-2026.11.02</title>
-  </programme>
-  <programme start="20261225193000 +0000" stop="20261225194459 +0000" channel="TVJSportsNetwork.jm">
-    <title>JAI pt. 4</title>
-  </programme>
-  <programme start="20261225194500 +0000" stop="20261225201500 +0000" channel="TVJSportsNetwork.jm">
-    <title>ON THE SIDELINE-MICHAEL FRATER</title>
-  </programme>
-  <programme start="20261225201500 +0000" stop="20261225211500 +0000" channel="TVJSportsNetwork.jm">
-    <title>JAAA NATIONAL CHAMPS 2026-DAY 1 HIGHLIGHTS</title>
-  </programme>
-  <programme start="20261225211500 +0000" stop="20261225225959 +0000" channel="TVJSportsNetwork.jm">
-    <title>JAI pt. 1</title>
   </programme>
   <programme start="20261225230000 +0000" stop="20261226004459 +0000" channel="TVJSportsNetwork.jm">
     <title>JAI pt. 2</title>
