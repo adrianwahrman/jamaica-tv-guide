@@ -504,15 +504,6 @@
   <programme start="20261231030000 +0000" stop="20261231040000 +0000" channel="MercyandTruthMinistriesTelevision.jm">
     <title>The Master’s Word</title>
   </programme>
-  <programme start="20261226230000 +0000" stop="20261227000000 +0000" channel="RETV.jm">
-    <title>UNPLUGGED-ETANA</title>
-  </programme>
-  <programme start="20261227000000 +0000" stop="20261227010000 +0000" channel="RETV.jm">
-    <title>VIDEO BLOCKS REGGAE SUMFEST 2025 NIGHT 2</title>
-  </programme>
-  <programme start="20261227010000 +0000" stop="20261227020000 +0000" channel="RETV.jm">
-    <title>ROMAIN VIRGO AND FRIENDS 2025</title>
-  </programme>
   <programme start="20261227020000 +0000" stop="20261227030000 +0000" channel="RETV.jm">
     <title>SOLID GOLD TRIBUTE ERNIE SMITH</title>
   </programme>
@@ -609,22 +600,7 @@
   <programme start="20261228080000 +0000" stop="20261228090000 +0000" channel="RETV.jm">
     <title>INTIMATE HIGHLIGHTS 2025</title>
   </programme>
-  <programme start="20261226230118 +0000" stop="20261227000000 +0000" channel="TVJ.jm">
-    <title>SCOTIABANK CHRISTMAS IN THE PARK 2026</title>
-  </programme>
-  <programme start="20261227000000 +0000" stop="20261227005400 +0000" channel="TVJ.jm">
-    <title>Prime Time News/Sports/Weather</title>
-  </programme>
-  <programme start="20261227005400 +0000" stop="20261227010000 +0000" channel="TVJ.jm">
-    <title>GATW- 40</title>
-  </programme>
-  <programme start="20261227010000 +0000" stop="20261227012500 +0000" channel="TVJ.jm">
-    <title>Intense</title>
-  </programme>
-  <programme start="20261227012500 +0000" stop="20261227013000 +0000" channel="TVJ.jm">
-    <title>Lotto Draw</title>
-  </programme>
-  <programme start="20261227013000 +0000" stop="20261227030000 +0000" channel="TVJ.jm">
+  <programme start="20261227020119 +0000" stop="20261227030000 +0000" channel="TVJ.jm">
     <title>BEST OF ER 2026</title>
   </programme>
   <programme start="20261227030000 +0000" stop="20261227040000 +0000" channel="TVJ.jm">
@@ -747,16 +723,7 @@
   <programme start="20261228040000 +0000" stop="20261228041500 +0000" channel="TVJ.jm">
     <title>Weekend News</title>
   </programme>
-  <programme start="20261226230000 +0000" stop="20261227004459 +0000" channel="TVJSportsNetwork.jm">
-    <title>JAI pt. 2</title>
-  </programme>
-  <programme start="20261227004500 +0000" stop="20261227005959 +0000" channel="TVJSportsNetwork.jm">
-    <title>JAI pt. 3</title>
-  </programme>
-  <programme start="20261227010000 +0000" stop="20261227015959 +0000" channel="TVJSportsNetwork.jm">
-    <title>RACKSTAR POOL TOURNAMENT 1</title>
-  </programme>
-  <programme start="20261227020000 +0000" stop="20261227040000 +0000" channel="TVJSportsNetwork.jm">
+  <programme start="20261227020119 +0000" stop="20261227040000 +0000" channel="TVJSportsNetwork.jm">
     <title>GIBSON MCCOOK RELAYS 2026 HIGHLIGHTS</title>
   </programme>
   <programme start="20261227040000 +0000" stop="20261227052959 +0000" channel="TVJSportsNetwork.jm">
