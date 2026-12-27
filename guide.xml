@@ -504,30 +504,6 @@
   <programme start="20261231030000 +0000" stop="20261231040000 +0000" channel="MercyandTruthMinistriesTelevision.jm">
     <title>The Master’s Word</title>
   </programme>
-  <programme start="20261227020000 +0000" stop="20261227030000 +0000" channel="RETV.jm">
-    <title>SOLID GOLD TRIBUTE ERNIE SMITH</title>
-  </programme>
-  <programme start="20261227030000 +0000" stop="20261227040000 +0000" channel="RETV.jm">
-    <title>PLAYLISTED GOSPEL 1-0424</title>
-  </programme>
-  <programme start="20261227040000 +0000" stop="20261227043000 +0000" channel="RETV.jm">
-    <title>TEEN ACCELERATE-S02E01</title>
-  </programme>
-  <programme start="20261227043000 +0000" stop="20261227050000 +0000" channel="RETV.jm">
-    <title>DAYBREAK-UMBRELLA BRUNCH-MILK AND HONEY</title>
-  </programme>
-  <programme start="20261227050000 +0000" stop="20261227060000 +0000" channel="RETV.jm">
-    <title>UNPLUGGED-MORGAN HERITAGE</title>
-  </programme>
-  <programme start="20261227060000 +0000" stop="20261227070000 +0000" channel="RETV.jm">
-    <title>VP RECORDS BUSY SIGNAL-PARTS OF THE PUZZLE</title>
-  </programme>
-  <programme start="20261227070000 +0000" stop="20261227080000 +0000" channel="RETV.jm">
-    <title>PLAYLISTED VIDEOS 08.22-01</title>
-  </programme>
-  <programme start="20261227080000 +0000" stop="20261227100000 +0000" channel="RETV.jm">
-    <title>RED BULL DANCE YOUR STYLE 2025</title>
-  </programme>
   <programme start="20261227100000 +0000" stop="20261227110000 +0000" channel="RETV.jm">
     <title>UNPLUGGED-KEVIN DOWNSWELL 2016</title>
   </programme>
@@ -600,28 +576,7 @@
   <programme start="20261228080000 +0000" stop="20261228090000 +0000" channel="RETV.jm">
     <title>INTIMATE HIGHLIGHTS 2025</title>
   </programme>
-  <programme start="20261227020119 +0000" stop="20261227030000 +0000" channel="TVJ.jm">
-    <title>BEST OF ER 2026</title>
-  </programme>
-  <programme start="20261227030000 +0000" stop="20261227040000 +0000" channel="TVJ.jm">
-    <title>KENNY ROGERS IN CONCERT</title>
-  </programme>
-  <programme start="20261227040000 +0000" stop="20261227043000 +0000" channel="TVJ.jm">
-    <title>From This Rock 2022</title>
-  </programme>
-  <programme start="20261227043000 +0000" stop="20261227062959 +0000" channel="TVJ.jm">
-    <title>Poppy Appeal Concert</title>
-  </programme>
-  <programme start="20261227063000 +0000" stop="20261227090000 +0000" channel="TVJ.jm">
-    <title>MOVIE</title>
-  </programme>
-  <programme start="20261227090000 +0000" stop="20261227095659 +0000" channel="TVJ.jm">
-    <title>In The Eye of the Storm</title>
-  </programme>
-  <programme start="20261227095700 +0000" stop="20261227100000 +0000" channel="TVJ.jm">
-    <title>NATIONAL ANTHEM</title>
-  </programme>
-  <programme start="20261227100000 +0000" stop="20261227110000 +0000" channel="TVJ.jm">
+  <programme start="20261227100120 +0000" stop="20261227110000 +0000" channel="TVJ.jm">
     <title>Universal Church for the Kingdom of God</title>
   </programme>
   <programme start="20261227110000 +0000" stop="20261227113000 +0000" channel="TVJ.jm">
@@ -722,27 +677,6 @@
   </programme>
   <programme start="20261228040000 +0000" stop="20261228041500 +0000" channel="TVJ.jm">
     <title>Weekend News</title>
-  </programme>
-  <programme start="20261227020119 +0000" stop="20261227040000 +0000" channel="TVJSportsNetwork.jm">
-    <title>GIBSON MCCOOK RELAYS 2026 HIGHLIGHTS</title>
-  </programme>
-  <programme start="20261227040000 +0000" stop="20261227052959 +0000" channel="TVJSportsNetwork.jm">
-    <title>Fight Night 2: Main Fight</title>
-  </programme>
-  <programme start="20261227053000 +0000" stop="20261227063000 +0000" channel="TVJSportsNetwork.jm">
-    <title>ISSA BOYS AND GIRLS CHAMPS 2026 HIGHLIGHTS DAY 2</title>
-  </programme>
-  <programme start="20261227063000 +0000" stop="20261227073000 +0000" channel="TVJSportsNetwork.jm">
-    <title>ISSA BOYS AND GIRLS CHAMPS 2026 HIGHLIGHTS DAY 3</title>
-  </programme>
-  <programme start="20261227073000 +0000" stop="20261227083000 +0000" channel="TVJSportsNetwork.jm">
-    <title>JAAA NATIONAL CHAMPS 2026-DAY 1 HIGHLIGHTS</title>
-  </programme>
-  <programme start="20261227083000 +0000" stop="20261227093000 +0000" channel="TVJSportsNetwork.jm">
-    <title>JAAA NATIONAL CHAMPS 2026-DAY 2 HIGHLIGHTS</title>
-  </programme>
-  <programme start="20261227093000 +0000" stop="20261227103000 +0000" channel="TVJSportsNetwork.jm">
-    <title>JAAA NATIONAL CHAMPS 2026-DAY 3 HIGHLIGHTS</title>
   </programme>
   <programme start="20261227103000 +0000" stop="20261227110000 +0000" channel="TVJSportsNetwork.jm">
     <title>ON THE SIDELINE-MARLON SAMUELS</title>
