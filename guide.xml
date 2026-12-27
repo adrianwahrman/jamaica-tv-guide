@@ -504,15 +504,6 @@
   <programme start="20261231030000 +0000" stop="20261231040000 +0000" channel="MercyandTruthMinistriesTelevision.jm">
     <title>The Master’s Word</title>
   </programme>
-  <programme start="20261226190000 +0000" stop="20261226200000 +0000" channel="RETV.jm">
-    <title>PLAYLISTED VIDEOS 08.22-01</title>
-  </programme>
-  <programme start="20261226200000 +0000" stop="20261226220000 +0000" channel="RETV.jm">
-    <title>RED BULL DANCE YOUR STYLE 2025</title>
-  </programme>
-  <programme start="20261226220000 +0000" stop="20261226230000 +0000" channel="RETV.jm">
-    <title>UNPLUGGED-KEVIN DOWNSWELL 2016</title>
-  </programme>
   <programme start="20261226230000 +0000" stop="20261227000000 +0000" channel="RETV.jm">
     <title>UNPLUGGED-ETANA</title>
   </programme>
@@ -615,34 +606,10 @@
   <programme start="20261228070000 +0000" stop="20261228080000 +0000" channel="RETV.jm">
     <title>PLAYLISTED VIDEOS 08.22-01</title>
   </programme>
-  <programme start="20261226180500 +0000" stop="20261226190459 +0000" channel="TVJ.jm">
-    <title>Christmas Story With Foofd</title>
+  <programme start="20261228080000 +0000" stop="20261228090000 +0000" channel="RETV.jm">
+    <title>INTIMATE HIGHLIGHTS 2025</title>
   </programme>
-  <programme start="20261226190500 +0000" stop="20261226200000 +0000" channel="TVJ.jm">
-    <title>JAMAICA PREMEIR LEAGUE FOOTBALL 2026</title>
-  </programme>
-  <programme start="20261226200000 +0000" stop="20261226200200 +0000" channel="TVJ.jm">
-    <title>Lotto Draw</title>
-  </programme>
-  <programme start="20261226200200 +0000" stop="20261226210000 +0000" channel="TVJ.jm">
-    <title>JAMAICA PREMEIR LEAGUE FOOTBALL 2026</title>
-  </programme>
-  <programme start="20261226210000 +0000" stop="20261226215959 +0000" channel="TVJ.jm">
-    <title>In The Eye of the Storm</title>
-  </programme>
-  <programme start="20261226220000 +0000" stop="20261226220500 +0000" channel="TVJ.jm">
-    <title>Lotto Draw</title>
-  </programme>
-  <programme start="20261226220500 +0000" stop="20261226223500 +0000" channel="TVJ.jm">
-    <title>Jamaica Magazine 2026</title>
-  </programme>
-  <programme start="20261226223500 +0000" stop="20261226224500 +0000" channel="TVJ.jm">
-    <title>CHRISTMAS CAROL-JILLISA</title>
-  </programme>
-  <programme start="20261226224500 +0000" stop="20261226225959 +0000" channel="TVJ.jm">
-    <title>Jamaica Magazine</title>
-  </programme>
-  <programme start="20261226230000 +0000" stop="20261227000000 +0000" channel="TVJ.jm">
+  <programme start="20261226230118 +0000" stop="20261227000000 +0000" channel="TVJ.jm">
     <title>SCOTIABANK CHRISTMAS IN THE PARK 2026</title>
   </programme>
   <programme start="20261227000000 +0000" stop="20261227005400 +0000" channel="TVJ.jm">
@@ -780,21 +747,6 @@
   <programme start="20261228040000 +0000" stop="20261228041500 +0000" channel="TVJ.jm">
     <title>Weekend News</title>
   </programme>
-  <programme start="20261226180118 +0000" stop="20261226193000 +0000" channel="TVJSportsNetwork.jm">
-    <title>JPL FOOTBALL-MATCH 52-2026.11.02</title>
-  </programme>
-  <programme start="20261226193000 +0000" stop="20261226194459 +0000" channel="TVJSportsNetwork.jm">
-    <title>JAI pt. 4</title>
-  </programme>
-  <programme start="20261226194500 +0000" stop="20261226201500 +0000" channel="TVJSportsNetwork.jm">
-    <title>ON THE SIDELINE-MICHAEL FRATER</title>
-  </programme>
-  <programme start="20261226201500 +0000" stop="20261226211500 +0000" channel="TVJSportsNetwork.jm">
-    <title>JAAA NATIONAL CHAMPS 2026-DAY 1 HIGHLIGHTS</title>
-  </programme>
-  <programme start="20261226211500 +0000" stop="20261226225959 +0000" channel="TVJSportsNetwork.jm">
-    <title>JAI pt. 1</title>
-  </programme>
   <programme start="20261226230000 +0000" stop="20261227004459 +0000" channel="TVJSportsNetwork.jm">
     <title>JAI pt. 2</title>
   </programme>
@@ -872,75 +824,6 @@
   </programme>
   <programme start="20261228020000 +0000" stop="20261228040000 +0000" channel="TVJSportsNetwork.jm">
     <title>GIBSON MCCOOK RELAYS 2026 HIGHLIGHTS</title>
-  </programme>
-  <programme start="20261226000000 +0000" stop="20261226013000 +0000" channel="TheIslamicNetwork.tt">
-    <title>Osman Turkish Series</title>
-  </programme>
-  <programme start="20261226013000 +0000" stop="20261226023000 +0000" channel="TheIslamicNetwork.tt">
-    <title>Shaykh Faisal Lecture</title>
-  </programme>
-  <programme start="20261226023000 +0000" stop="20261226090600 +0000" channel="TheIslamicNetwork.tt">
-    <title>IBN Nightly Lectures</title>
-  </programme>
-  <programme start="20261226090600 +0000" stop="20261226091500 +0000" channel="TheIslamicNetwork.tt">
-    <title>Fajr Adhaan</title>
-  </programme>
-  <programme start="20261226091500 +0000" stop="20261226100000 +0000" channel="TheIslamicNetwork.tt">
-    <title>Juz</title>
-  </programme>
-  <programme start="20261226100000 +0000" stop="20261226113000 +0000" channel="TheIslamicNetwork.tt">
-    <title>Shaykh Faisal Lecture</title>
-  </programme>
-  <programme start="20261226113000 +0000" stop="20261226123000 +0000" channel="TheIslamicNetwork.tt">
-    <title>Rhythms of the World</title>
-  </programme>
-  <programme start="20261226123000 +0000" stop="20261226133000 +0000" channel="TheIslamicNetwork.tt">
-    <title>Children Programme</title>
-  </programme>
-  <programme start="20261226133000 +0000" stop="20261226143000 +0000" channel="TheIslamicNetwork.tt">
-    <title>Children Programme</title>
-  </programme>
-  <programme start="20261226143000 +0000" stop="20261226150000 +0000" channel="TheIslamicNetwork.tt">
-    <title>Children Programme</title>
-  </programme>
-  <programme start="20261226150000 +0000" stop="20261226160000 +0000" channel="TheIslamicNetwork.tt">
-    <title>IBN Special</title>
-  </programme>
-  <programme start="20261226160000 +0000" stop="20261226164500 +0000" channel="TheIslamicNetwork.tt">
-    <title>IBN Special</title>
-  </programme>
-  <programme start="20261226164500 +0000" stop="20261226170000 +0000" channel="TheIslamicNetwork.tt">
-    <title>Zuhr Adhaan</title>
-  </programme>
-  <programme start="20261226170000 +0000" stop="20261226180000 +0000" channel="TheIslamicNetwork.tt">
-    <title>IBN Special</title>
-  </programme>
-  <programme start="20261226180000 +0000" stop="20261226190000 +0000" channel="TheIslamicNetwork.tt">
-    <title>IBN Special</title>
-  </programme>
-  <programme start="20261226190000 +0000" stop="20261226200000 +0000" channel="TheIslamicNetwork.tt">
-    <title>IBN Special</title>
-  </programme>
-  <programme start="20261226200000 +0000" stop="20261226204500 +0000" channel="TheIslamicNetwork.tt">
-    <title>IBN Special</title>
-  </programme>
-  <programme start="20261226204500 +0000" stop="20261226210000 +0000" channel="TheIslamicNetwork.tt">
-    <title>Asr Adhaan</title>
-  </programme>
-  <programme start="20261226210000 +0000" stop="20261226215500 +0000" channel="TheIslamicNetwork.tt">
-    <title>IBN Special</title>
-  </programme>
-  <programme start="20261226215500 +0000" stop="20261226220000 +0000" channel="TheIslamicNetwork.tt">
-    <title>Maghrib Adhaan</title>
-  </programme>
-  <programme start="20261226220000 +0000" stop="20261226230000 +0000" channel="TheIslamicNetwork.tt">
-    <title>IBN Special</title>
-  </programme>
-  <programme start="20261226230000 +0000" stop="20261226234500 +0000" channel="TheIslamicNetwork.tt">
-    <title>Mehmed: Fetihler Sultani</title>
-  </programme>
-  <programme start="20261226234500 +0000" stop="20261227000000 +0000" channel="TheIslamicNetwork.tt">
-    <title>Isha Adhaan</title>
   </programme>
   <programme start="20261227000000 +0000" stop="20261227010000 +0000" channel="TheIslamicNetwork.tt">
     <title>IBN Special</title>
