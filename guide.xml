@@ -417,36 +417,6 @@
   <programme start="20270101030000 +0000" stop="20270101033000 +0000" channel="MercyandTruthMinistriesTelevision.jm">
     <title>The Physician Needs The Great Physician</title>
   </programme>
-  <programme start="20261229010000 +0000" stop="20261229012500 +0000" channel="TVJ.jm">
-    <title>JPL FOOTBALL-MATCH 107-2026.12.28-LIVE</title>
-  </programme>
-  <programme start="20261229012500 +0000" stop="20261229013000 +0000" channel="TVJ.jm">
-    <title>Lotto Draw</title>
-  </programme>
-  <programme start="20261229013000 +0000" stop="20261229030000 +0000" channel="TVJ.jm">
-    <title>JPL FOOTBALL-MATCH 107-2026.12.28-LIVE</title>
-  </programme>
-  <programme start="20261229030000 +0000" stop="20261229032959 +0000" channel="TVJ.jm">
-    <title>Wedding Dreams E06</title>
-  </programme>
-  <programme start="20261229033000 +0000" stop="20261229035500 +0000" channel="TVJ.jm">
-    <title>Nightly News</title>
-  </programme>
-  <programme start="20261229035500 +0000" stop="20261229040100 +0000" channel="TVJ.jm">
-    <title>GATW-S40E07</title>
-  </programme>
-  <programme start="20261229040100 +0000" stop="20261229043100 +0000" channel="TVJ.jm">
-    <title>Entertainment Report 2026</title>
-  </programme>
-  <programme start="20261229043100 +0000" stop="20261229062559 +0000" channel="TVJ.jm">
-    <title>Christmas Story With Foofd</title>
-  </programme>
-  <programme start="20261229062600 +0000" stop="20261229083059 +0000" channel="TVJ.jm">
-    <title>Smile In The Yard rb</title>
-  </programme>
-  <programme start="20261229083100 +0000" stop="20261229083500 +0000" channel="TVJ.jm">
-    <title>Christmas Carols-JOMO PANIS ANGELICUS</title>
-  </programme>
   <programme start="20261229083500 +0000" stop="20261229090500 +0000" channel="TVJ.jm">
     <title>Jamaica Magazine 2026</title>
   </programme>
@@ -572,21 +542,6 @@
   </programme>
   <programme start="20261230040000 +0000" stop="20261230040600 +0000" channel="TVJ.jm">
     <title>GATW-S40E24</title>
-  </programme>
-  <programme start="20261229010000 +0000" stop="20261229030000 +0000" channel="TVJSportsNetwork.jm">
-    <title>JPL FOOTBALL-MATCH 02-2026.11.30-REC</title>
-  </programme>
-  <programme start="20261229030000 +0000" stop="20261229035959 +0000" channel="TVJSportsNetwork.jm">
-    <title>Losing It E12</title>
-  </programme>
-  <programme start="20261229040000 +0000" stop="20261229045959 +0000" channel="TVJSportsNetwork.jm">
-    <title>Fight Night 2: Amateur</title>
-  </programme>
-  <programme start="20261229050000 +0000" stop="20261229062959 +0000" channel="TVJSportsNetwork.jm">
-    <title>Diamond Mile Part A</title>
-  </programme>
-  <programme start="20261229063000 +0000" stop="20261229082959 +0000" channel="TVJSportsNetwork.jm">
-    <title>Diamond Mile Part B</title>
   </programme>
   <programme start="20261229083000 +0000" stop="20261229093000 +0000" channel="TVJSportsNetwork.jm">
     <title>ISSA BOYS AND GIRLS CHAMPS 2026 HIGHLIGHTS DAY 1</title>
