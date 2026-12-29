@@ -417,33 +417,6 @@
   <programme start="20270101030000 +0000" stop="20270101033000 +0000" channel="MercyandTruthMinistriesTelevision.jm">
     <title>The Physician Needs The Great Physician</title>
   </programme>
-  <programme start="20261228200200 +0000" stop="20261228202959 +0000" channel="TVJ.jm">
-    <title>Watch N Win E05</title>
-  </programme>
-  <programme start="20261228203000 +0000" stop="20261228205959 +0000" channel="TVJ.jm">
-    <title>Watch N Win E06</title>
-  </programme>
-  <programme start="20261228210000 +0000" stop="20261228212359 +0000" channel="TVJ.jm">
-    <title>Watch N Win E07</title>
-  </programme>
-  <programme start="20261228212400 +0000" stop="20261228215359 +0000" channel="TVJ.jm">
-    <title>Get Moving Kids: Dance Workout</title>
-  </programme>
-  <programme start="20261228215400 +0000" stop="20261228220000 +0000" channel="TVJ.jm">
-    <title>GATW-S40E06</title>
-  </programme>
-  <programme start="20261228220000 +0000" stop="20261228220500 +0000" channel="TVJ.jm">
-    <title>Lotto Draw</title>
-  </programme>
-  <programme start="20261228220500 +0000" stop="20261229000000 +0000" channel="TVJ.jm">
-    <title>JPL FOOTBALL-MATCH 112-2026.12.28-LIVE</title>
-  </programme>
-  <programme start="20261229000000 +0000" stop="20261229005400 +0000" channel="TVJ.jm">
-    <title>Prime Time News REC-2026.12.28</title>
-  </programme>
-  <programme start="20261229005400 +0000" stop="20261229010000 +0000" channel="TVJ.jm">
-    <title>GATW-S40E37</title>
-  </programme>
   <programme start="20261229010000 +0000" stop="20261229012500 +0000" channel="TVJ.jm">
     <title>JPL FOOTBALL-MATCH 107-2026.12.28-LIVE</title>
   </programme>
@@ -599,21 +572,6 @@
   </programme>
   <programme start="20261230040000 +0000" stop="20261230040600 +0000" channel="TVJ.jm">
     <title>GATW-S40E24</title>
-  </programme>
-  <programme start="20261228200118 +0000" stop="20261228203000 +0000" channel="TVJSportsNetwork.jm">
-    <title>ISSA BOYS AND GIRLS CHAMPS 2026 HIGHLIGHTS DAY 1</title>
-  </programme>
-  <programme start="20261228203000 +0000" stop="20261228213000 +0000" channel="TVJSportsNetwork.jm">
-    <title>ISSA BOYS AND GIRLS CHAMPS 2026 HIGHLIGHTS DAY 2</title>
-  </programme>
-  <programme start="20261228213000 +0000" stop="20261228220000 +0000" channel="TVJSportsNetwork.jm">
-    <title>ON THE SIDELINE-KERRON STEWART</title>
-  </programme>
-  <programme start="20261228220000 +0000" stop="20261229000000 +0000" channel="TVJSportsNetwork.jm">
-    <title>JPL FOOTBALL-MATCH 1-2026.11.30-REC</title>
-  </programme>
-  <programme start="20261229000000 +0000" stop="20261229005959 +0000" channel="TVJSportsNetwork.jm">
-    <title>Losing It E11</title>
   </programme>
   <programme start="20261229010000 +0000" stop="20261229030000 +0000" channel="TVJSportsNetwork.jm">
     <title>JPL FOOTBALL-MATCH 02-2026.11.30-REC</title>
