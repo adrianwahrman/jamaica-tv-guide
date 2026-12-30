@@ -426,33 +426,6 @@
   <programme start="20270101030000 +0000" stop="20270101033000 +0000" channel="MercyandTruthMinistriesTelevision.jm">
     <title>The Physician Needs The Great Physician</title>
   </programme>
-  <programme start="20261230000117 +0000" stop="20261230011900 +0000" channel="TVJ.jm">
-    <title>Prime Time News</title>
-  </programme>
-  <programme start="20261230011900 +0000" stop="20261230012500 +0000" channel="TVJ.jm">
-    <title>GATW-S40E40</title>
-  </programme>
-  <programme start="20261230012500 +0000" stop="20261230013300 +0000" channel="TVJ.jm">
-    <title>Lotto Draw</title>
-  </programme>
-  <programme start="20261230013300 +0000" stop="20261230023300 +0000" channel="TVJ.jm">
-    <title>SCOTIABANK STAFF GALA 2026</title>
-  </programme>
-  <programme start="20261230023300 +0000" stop="20261230033000 +0000" channel="TVJ.jm">
-    <title>Layers of Soul-S01E02</title>
-  </programme>
-  <programme start="20261230033000 +0000" stop="20261230040000 +0000" channel="TVJ.jm">
-    <title>Nightly News</title>
-  </programme>
-  <programme start="20261230040000 +0000" stop="20261230040600 +0000" channel="TVJ.jm">
-    <title>GATW-S40E24</title>
-  </programme>
-  <programme start="20261230040600 +0000" stop="20261230060600 +0000" channel="TVJ.jm">
-    <title>BEST OF ER 2026</title>
-  </programme>
-  <programme start="20261230060600 +0000" stop="20261230080959 +0000" channel="TVJ.jm">
-    <title>Smile In The Yard rb</title>
-  </programme>
   <programme start="20261230081000 +0000" stop="20261230090500 +0000" channel="TVJ.jm">
     <title>Daytime Live (RB)</title>
   </programme>
@@ -594,22 +567,7 @@
   <programme start="20261231040600 +0000" stop="20261231043600 +0000" channel="TVJ.jm">
     <title>Intense-2026.12.26 (RB)</title>
   </programme>
-  <programme start="20261230000000 +0000" stop="20261230005959 +0000" channel="TVJSportsNetwork.jm">
-    <title>RACKSTAR POOL TOURNAMENT 3</title>
-  </programme>
-  <programme start="20261230010000 +0000" stop="20261230015959 +0000" channel="TVJSportsNetwork.jm">
-    <title>RACKSTAR POOL TOURNAMENT 4</title>
-  </programme>
-  <programme start="20261230020000 +0000" stop="20261230040000 +0000" channel="TVJSportsNetwork.jm">
-    <title>GIBSON MCCOOK RELAYS 2026 HIGHLIGHTS</title>
-  </programme>
-  <programme start="20261230040000 +0000" stop="20261230052959 +0000" channel="TVJSportsNetwork.jm">
-    <title>Fight Night 2: Amateur</title>
-  </programme>
-  <programme start="20261230053000 +0000" stop="20261230072959 +0000" channel="TVJSportsNetwork.jm">
-    <title>T20 Cricket: Tacky High School vs Clarendon College</title>
-  </programme>
-  <programme start="20261230073000 +0000" stop="20261230083000 +0000" channel="TVJSportsNetwork.jm">
+  <programme start="20261230080119 +0000" stop="20261230083000 +0000" channel="TVJSportsNetwork.jm">
     <title>ISSA BOYS AND GIRLS CHAMPS 2026 HIGHLIGHTS DAY 1</title>
   </programme>
   <programme start="20261230083000 +0000" stop="20261230093000 +0000" channel="TVJSportsNetwork.jm">
