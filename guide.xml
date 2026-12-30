@@ -21,36 +21,6 @@
   <channel id="TheIslamicNetwork.tt">
     <display-name>The Islamic Network</display-name>
   </channel>
-  <programme start="20261228080000 +0000" stop="20261228120000 +0000" channel="CaribbeanGospelTV.jm">
-    <title>Radiant TV</title>
-  </programme>
-  <programme start="20261228120000 +0000" stop="20261228130000 +0000" channel="CaribbeanGospelTV.jm">
-    <title>Enjoying Everyday Life</title>
-  </programme>
-  <programme start="20261228130000 +0000" stop="20261228140000 +0000" channel="CaribbeanGospelTV.jm">
-    <title>Hope is Rising</title>
-  </programme>
-  <programme start="20261228140000 +0000" stop="20261228150000 +0000" channel="CaribbeanGospelTV.jm">
-    <title>Worth Hearing</title>
-  </programme>
-  <programme start="20261228150000 +0000" stop="20261228160000 +0000" channel="CaribbeanGospelTV.jm">
-    <title>Powerwalk Broadcast</title>
-  </programme>
-  <programme start="20261228160000 +0000" stop="20261228220000 +0000" channel="CaribbeanGospelTV.jm">
-    <title>Movie Hour</title>
-  </programme>
-  <programme start="20261228220000 +0000" stop="20261228230000 +0000" channel="CaribbeanGospelTV.jm">
-    <title>Billy Graham.TV</title>
-  </programme>
-  <programme start="20261228230000 +0000" stop="20261229000000 +0000" channel="CaribbeanGospelTV.jm">
-    <title>Let My People Know</title>
-  </programme>
-  <programme start="20261229000000 +0000" stop="20261229010000 +0000" channel="CaribbeanGospelTV.jm">
-    <title>Focus on the Family Broadcast</title>
-  </programme>
-  <programme start="20261229010000 +0000" stop="20261229080000 +0000" channel="CaribbeanGospelTV.jm">
-    <title>Inside d' Industry</title>
-  </programme>
   <programme start="20261229080000 +0000" stop="20261229120000 +0000" channel="CaribbeanGospelTV.jm">
     <title>Radiant TV</title>
   </programme>
@@ -126,23 +96,44 @@
   <programme start="20270101030000 +0000" stop="20270101080000 +0000" channel="CaribbeanGospelTV.jm">
     <title>A New Life</title>
   </programme>
-  <programme start="20261228030000 +0000" stop="20261228070000 +0000" channel="JNN.jm">
-    <title>Jamaican News Network</title>
+  <programme start="20270101080000 +0000" stop="20270101120000 +0000" channel="CaribbeanGospelTV.jm">
+    <title>Radiant TV</title>
   </programme>
-  <programme start="20261228070000 +0000" stop="20261228110000 +0000" channel="JNN.jm">
-    <title>Jamaican News Network</title>
+  <programme start="20270101120000 +0000" stop="20270101130000 +0000" channel="CaribbeanGospelTV.jm">
+    <title>Enjoying Everyday Life</title>
   </programme>
-  <programme start="20261228110000 +0000" stop="20261228150000 +0000" channel="JNN.jm">
-    <title>Jamaican News Network</title>
+  <programme start="20270101130000 +0000" stop="20270101140000 +0000" channel="CaribbeanGospelTV.jm">
+    <title>Hope is Rising</title>
   </programme>
-  <programme start="20261228150000 +0000" stop="20261228190000 +0000" channel="JNN.jm">
-    <title>Jamaican News Network</title>
+  <programme start="20270101140000 +0000" stop="20270101150000 +0000" channel="CaribbeanGospelTV.jm">
+    <title>Worth Hearing</title>
   </programme>
-  <programme start="20261228190000 +0000" stop="20261228230000 +0000" channel="JNN.jm">
-    <title>Jamaican News Network</title>
+  <programme start="20270101150000 +0000" stop="20270101160000 +0000" channel="CaribbeanGospelTV.jm">
+    <title>Turning Point</title>
   </programme>
-  <programme start="20261228230000 +0000" stop="20261229030000 +0000" channel="JNN.jm">
-    <title>Jamaican News Network</title>
+  <programme start="20270101160000 +0000" stop="20270101190000 +0000" channel="CaribbeanGospelTV.jm">
+    <title>Movie Hour</title>
+  </programme>
+  <programme start="20270101190000 +0000" stop="20270101220000 +0000" channel="CaribbeanGospelTV.jm">
+    <title>Inside d' Industry</title>
+  </programme>
+  <programme start="20270101220000 +0000" stop="20270101230000 +0000" channel="CaribbeanGospelTV.jm">
+    <title>Benestelle Inspires</title>
+  </programme>
+  <programme start="20270101230000 +0000" stop="20270102000000 +0000" channel="CaribbeanGospelTV.jm">
+    <title>Miracles Now</title>
+  </programme>
+  <programme start="20270102000000 +0000" stop="20270102010000 +0000" channel="CaribbeanGospelTV.jm">
+    <title>Focus on the Family</title>
+  </programme>
+  <programme start="20270102010000 +0000" stop="20270102020000 +0000" channel="CaribbeanGospelTV.jm">
+    <title>Power Walk Broadcast</title>
+  </programme>
+  <programme start="20270102020000 +0000" stop="20270102030000 +0000" channel="CaribbeanGospelTV.jm">
+    <title>Let My People Know</title>
+  </programme>
+  <programme start="20270102030000 +0000" stop="20270102050000 +0000" channel="CaribbeanGospelTV.jm">
+    <title>It is Written</title>
   </programme>
   <programme start="20261229030000 +0000" stop="20261229070000 +0000" channel="JNN.jm">
     <title>Jamaican News Network</title>
@@ -199,6 +190,24 @@
     <title>Jamaican News Network</title>
   </programme>
   <programme start="20270101030000 +0000" stop="20270101070000 +0000" channel="JNN.jm">
+    <title>Jamaican News Network</title>
+  </programme>
+  <programme start="20270101070000 +0000" stop="20270101110000 +0000" channel="JNN.jm">
+    <title>Jamaican News Network</title>
+  </programme>
+  <programme start="20270101110000 +0000" stop="20270101150000 +0000" channel="JNN.jm">
+    <title>Jamaican News Network</title>
+  </programme>
+  <programme start="20270101150000 +0000" stop="20270101190000 +0000" channel="JNN.jm">
+    <title>Jamaican News Network</title>
+  </programme>
+  <programme start="20270101190000 +0000" stop="20270101230000 +0000" channel="JNN.jm">
+    <title>Jamaican News Network</title>
+  </programme>
+  <programme start="20270101230000 +0000" stop="20270102030000 +0000" channel="JNN.jm">
+    <title>Jamaican News Network</title>
+  </programme>
+  <programme start="20270102030000 +0000" stop="20270102070000 +0000" channel="JNN.jm">
     <title>Jamaican News Network</title>
   </programme>
   <programme start="20261230050000 +0000" stop="20261230053000 +0000" channel="MercyandTruthMinistriesTelevision.jm">
@@ -417,81 +426,6 @@
   <programme start="20270101030000 +0000" stop="20270101033000 +0000" channel="MercyandTruthMinistriesTelevision.jm">
     <title>The Physician Needs The Great Physician</title>
   </programme>
-  <programme start="20261229083500 +0000" stop="20261229090500 +0000" channel="TVJ.jm">
-    <title>Jamaica Magazine 2026</title>
-  </programme>
-  <programme start="20261229090500 +0000" stop="20261229100000 +0000" channel="TVJ.jm">
-    <title>Prime Time News (RB)</title>
-  </programme>
-  <programme start="20261229100000 +0000" stop="20261229100300 +0000" channel="TVJ.jm">
-    <title>NATIONAL ANTHEM</title>
-  </programme>
-  <programme start="20261229100300 +0000" stop="20261229103000 +0000" channel="TVJ.jm">
-    <title>Universal Church for the Kingdom of God</title>
-  </programme>
-  <programme start="20261229103000 +0000" stop="20261229110000 +0000" channel="TVJ.jm">
-    <title>GENERATIONS LEGACY-S26E238</title>
-  </programme>
-  <programme start="20261229110000 +0000" stop="20261229125400 +0000" channel="TVJ.jm">
-    <title>SMILE JAMAICA LIVE</title>
-  </programme>
-  <programme start="20261229125400 +0000" stop="20261229130000 +0000" channel="TVJ.jm">
-    <title>GATW-S40E38</title>
-  </programme>
-  <programme start="20261229130000 +0000" stop="20261229133000 +0000" channel="TVJ.jm">
-    <title>TAILORED FOR TASTE CHRISTMAS EPISODES</title>
-  </programme>
-  <programme start="20261229133000 +0000" stop="20261229133500 +0000" channel="TVJ.jm">
-    <title>Lotto Draw</title>
-  </programme>
-  <programme start="20261229133500 +0000" stop="20261229133800 +0000" channel="TVJ.jm">
-    <title>KFC GREETINGS 2026-PIZZA HUT BARBICAN</title>
-  </programme>
-  <programme start="20261229133800 +0000" stop="20261229135259 +0000" channel="TVJ.jm">
-    <title>WellFit Conversations</title>
-  </programme>
-  <programme start="20261229135300 +0000" stop="20261229135900 +0000" channel="TVJ.jm">
-    <title>JAMICON-OLIVE LEWIN</title>
-  </programme>
-  <programme start="20261229135900 +0000" stop="20261229140500 +0000" channel="TVJ.jm">
-    <title>GATW-S40E20</title>
-  </programme>
-  <programme start="20261229140500 +0000" stop="20261229143300 +0000" channel="TVJ.jm">
-    <title>Hill an Gully Ride 2026 (RB)</title>
-  </programme>
-  <programme start="20261229143300 +0000" stop="20261229150500 +0000" channel="TVJ.jm">
-    <title>PROFILE-S2026E51 (RB)</title>
-  </programme>
-  <programme start="20261229150500 +0000" stop="20261229152959 +0000" channel="TVJ.jm">
-    <title>Jamaica Magazine</title>
-  </programme>
-  <programme start="20261229153000 +0000" stop="20261229153500 +0000" channel="TVJ.jm">
-    <title>Lotto Draw</title>
-  </programme>
-  <programme start="20261229153500 +0000" stop="20261229162859 +0000" channel="TVJ.jm">
-    <title>Windrush Stories pt. 1</title>
-  </programme>
-  <programme start="20261229162900 +0000" stop="20261229165359 +0000" channel="TVJ.jm">
-    <title>Tis The Season E01</title>
-  </programme>
-  <programme start="20261229165400 +0000" stop="20261229170000 +0000" channel="TVJ.jm">
-    <title>GATW-S40E39</title>
-  </programme>
-  <programme start="20261229170000 +0000" stop="20261229173000 +0000" channel="TVJ.jm">
-    <title>Midday News</title>
-  </programme>
-  <programme start="20261229173000 +0000" stop="20261229180000 +0000" channel="TVJ.jm">
-    <title>GENERATIONS LEGACY-S26E238</title>
-  </programme>
-  <programme start="20261229180000 +0000" stop="20261229180500 +0000" channel="TVJ.jm">
-    <title>Lotto Draw</title>
-  </programme>
-  <programme start="20261229180500 +0000" stop="20261229190000 +0000" channel="TVJ.jm">
-    <title>Daytime Live</title>
-  </programme>
-  <programme start="20261229190000 +0000" stop="20261229190300 +0000" channel="TVJ.jm">
-    <title>KFC GREETINGS 2026-PIZZA HUT BARBICAN</title>
-  </programme>
   <programme start="20261229190300 +0000" stop="20261229200000 +0000" channel="TVJ.jm">
     <title>KEEP SMILING JAMAICA</title>
   </programme>
@@ -543,29 +477,152 @@
   <programme start="20261230040000 +0000" stop="20261230040600 +0000" channel="TVJ.jm">
     <title>GATW-S40E24</title>
   </programme>
-  <programme start="20261229083000 +0000" stop="20261229093000 +0000" channel="TVJSportsNetwork.jm">
-    <title>ISSA BOYS AND GIRLS CHAMPS 2026 HIGHLIGHTS DAY 1</title>
+  <programme start="20261230040600 +0000" stop="20261230060600 +0000" channel="TVJ.jm">
+    <title>BEST OF ER 2026</title>
   </programme>
-  <programme start="20261229093000 +0000" stop="20261229103000 +0000" channel="TVJSportsNetwork.jm">
-    <title>ISSA BOYS AND GIRLS CHAMPS 2026 HIGHLIGHTS DAY 2</title>
+  <programme start="20261230060600 +0000" stop="20261230080959 +0000" channel="TVJ.jm">
+    <title>Smile In The Yard rb</title>
   </programme>
-  <programme start="20261229103000 +0000" stop="20261229110000 +0000" channel="TVJSportsNetwork.jm">
-    <title>ON THE SIDELINE-SANYA RICHARDS</title>
+  <programme start="20261230081000 +0000" stop="20261230090500 +0000" channel="TVJ.jm">
+    <title>Daytime Live (RB)</title>
   </programme>
-  <programme start="20261229110000 +0000" stop="20261229115959 +0000" channel="TVJSportsNetwork.jm">
-    <title>Losing It Episode 12- Throwback Challenges</title>
+  <programme start="20261230090500 +0000" stop="20261230100000 +0000" channel="TVJ.jm">
+    <title>Prime Time News RB</title>
   </programme>
-  <programme start="20261229120000 +0000" stop="20261229135959 +0000" channel="TVJSportsNetwork.jm">
-    <title>Diamond Mile Part A</title>
+  <programme start="20261230100000 +0000" stop="20261230100300 +0000" channel="TVJ.jm">
+    <title>NATIONAL ANTHEM</title>
   </programme>
-  <programme start="20261229140000 +0000" stop="20261229160000 +0000" channel="TVJSportsNetwork.jm">
-    <title>GIBSON MCCOOK RELAYS 2026 HIGHLIGHTS</title>
+  <programme start="20261230100300 +0000" stop="20261230103000 +0000" channel="TVJ.jm">
+    <title>Universal Church for the Kingdom of God</title>
   </programme>
-  <programme start="20261229160000 +0000" stop="20261229172959 +0000" channel="TVJSportsNetwork.jm">
-    <title>Diamond Mile Part B</title>
+  <programme start="20261230103000 +0000" stop="20261230110000 +0000" channel="TVJ.jm">
+    <title>WELL FIT WORKOUT-S01E05</title>
   </programme>
-  <programme start="20261229173000 +0000" stop="20261229192959 +0000" channel="TVJSportsNetwork.jm">
-    <title>T20 Cricket: Tacky High School vs Clarendon College</title>
+  <programme start="20261230110000 +0000" stop="20261230125400 +0000" channel="TVJ.jm">
+    <title>SMILE JAMAICA LIVE</title>
+  </programme>
+  <programme start="20261230125400 +0000" stop="20261230130000 +0000" channel="TVJ.jm">
+    <title>GREETINGS ACROSS THE WORLD - 40</title>
+  </programme>
+  <programme start="20261230130000 +0000" stop="20261230133000 +0000" channel="TVJ.jm">
+    <title>WELL FIT CONVERSATIONS-S01E07</title>
+  </programme>
+  <programme start="20261230133000 +0000" stop="20261230133500 +0000" channel="TVJ.jm">
+    <title>Lotto Draw</title>
+  </programme>
+  <programme start="20261230133500 +0000" stop="20261230133800 +0000" channel="TVJ.jm">
+    <title>KFC GREETINGS 2026-PIZZA HUT NEW KINGSTON</title>
+  </programme>
+  <programme start="20261230133800 +0000" stop="20261230134600 +0000" channel="TVJ.jm">
+    <title>JAMAICAN TINGS-COCONUT OIL</title>
+  </programme>
+  <programme start="20261230134600 +0000" stop="20261230135400 +0000" channel="TVJ.jm">
+    <title>REGGAE REASONING-KUMAR</title>
+  </programme>
+  <programme start="20261230135400 +0000" stop="20261230140000 +0000" channel="TVJ.jm">
+    <title>GREETINGS ACROSS THE WORLD - 40</title>
+  </programme>
+  <programme start="20261230140000 +0000" stop="20261230150000 +0000" channel="TVJ.jm">
+    <title>MOJ DEBATE SERIES-S2026E04</title>
+  </programme>
+  <programme start="20261230150000 +0000" stop="20261230152959 +0000" channel="TVJ.jm">
+    <title>Jamaica Magazine</title>
+  </programme>
+  <programme start="20261230153000 +0000" stop="20261230153500 +0000" channel="TVJ.jm">
+    <title>Lotto Draw</title>
+  </programme>
+  <programme start="20261230153500 +0000" stop="20261230160459 +0000" channel="TVJ.jm">
+    <title>Tis The Season E01</title>
+  </programme>
+  <programme start="20261230160500 +0000" stop="20261230163459 +0000" channel="TVJ.jm">
+    <title>Tis The Season E02</title>
+  </programme>
+  <programme start="20261230163500 +0000" stop="20261230164500 +0000" channel="TVJ.jm">
+    <title>JAMAICAN TINGS-ESCHOVICH</title>
+  </programme>
+  <programme start="20261230164500 +0000" stop="20261230165400 +0000" channel="TVJ.jm">
+    <title>REGGAE REASONING-SAMORY I</title>
+  </programme>
+  <programme start="20261230165400 +0000" stop="20261230170000 +0000" channel="TVJ.jm">
+    <title>GREETINGS ACROSS THE WORLD - 40</title>
+  </programme>
+  <programme start="20261230170000 +0000" stop="20261230173000 +0000" channel="TVJ.jm">
+    <title>Midday News</title>
+  </programme>
+  <programme start="20261230173000 +0000" stop="20261230180000 +0000" channel="TVJ.jm">
+    <title>GENERATIONS LEGACY-S26E239</title>
+  </programme>
+  <programme start="20261230180000 +0000" stop="20261230180500 +0000" channel="TVJ.jm">
+    <title>Lotto Draw</title>
+  </programme>
+  <programme start="20261230180500 +0000" stop="20261230183500 +0000" channel="TVJ.jm">
+    <title>THE LISTING-S06E05</title>
+  </programme>
+  <programme start="20261230183500 +0000" stop="20261230190000 +0000" channel="TVJ.jm">
+    <title>TIS THE SEASON-S02E01</title>
+  </programme>
+  <programme start="20261230190000 +0000" stop="20261230190300 +0000" channel="TVJ.jm">
+    <title>KFC GREETINGS 2026-PIZZA HUT NEW KINGSTON</title>
+  </programme>
+  <programme start="20261230190300 +0000" stop="20261230200000 +0000" channel="TVJ.jm">
+    <title>KEEP SMILING JAMAICA-2026.12.30</title>
+  </programme>
+  <programme start="20261230200000 +0000" stop="20261230200200 +0000" channel="TVJ.jm">
+    <title>Lotto Draw</title>
+  </programme>
+  <programme start="20261230200200 +0000" stop="20261230202959 +0000" channel="TVJ.jm">
+    <title>JSCQ Best of 2026</title>
+  </programme>
+  <programme start="20261230203000 +0000" stop="20261230205959 +0000" channel="TVJ.jm">
+    <title>JSCQ Road to Finals</title>
+  </programme>
+  <programme start="20261230210000 +0000" stop="20261230212359 +0000" channel="TVJ.jm">
+    <title>JSCQ Grand Finale</title>
+  </programme>
+  <programme start="20261230212400 +0000" stop="20261230215400 +0000" channel="TVJ.jm">
+    <title>CTHINK DEBATE SERIES-E12</title>
+  </programme>
+  <programme start="20261230215400 +0000" stop="20261230220000 +0000" channel="TVJ.jm">
+    <title>GREETINGS ACROSS THE WORLD - 40</title>
+  </programme>
+  <programme start="20261230220000 +0000" stop="20261230220500 +0000" channel="TVJ.jm">
+    <title>Lotto Draw</title>
+  </programme>
+  <programme start="20261230220500 +0000" stop="20261230223500 +0000" channel="TVJ.jm">
+    <title>Jamaica Magazine 2026</title>
+  </programme>
+  <programme start="20261230223500 +0000" stop="20261230230000 +0000" channel="TVJ.jm">
+    <title>CNN INTERNATIONAL NEWS 2026</title>
+  </programme>
+  <programme start="20261230230000 +0000" stop="20261230232959 +0000" channel="TVJ.jm">
+    <title>Profile rb</title>
+  </programme>
+  <programme start="20261230233000 +0000" stop="20261230235959 +0000" channel="TVJ.jm">
+    <title>Caribbean Medical</title>
+  </programme>
+  <programme start="20261231000000 +0000" stop="20261231011900 +0000" channel="TVJ.jm">
+    <title>Prime Time News</title>
+  </programme>
+  <programme start="20261231011900 +0000" stop="20261231012500 +0000" channel="TVJ.jm">
+    <title>GREETINGS ACROSS THE WORLD - 40</title>
+  </programme>
+  <programme start="20261231012500 +0000" stop="20261231013000 +0000" channel="TVJ.jm">
+    <title>Lotto Draw</title>
+  </programme>
+  <programme start="20261231013000 +0000" stop="20261231023000 +0000" channel="TVJ.jm">
+    <title>ALL ANGLES</title>
+  </programme>
+  <programme start="20261231023000 +0000" stop="20261231033000 +0000" channel="TVJ.jm">
+    <title>Religious Hardtalk 2010</title>
+  </programme>
+  <programme start="20261231033000 +0000" stop="20261231040000 +0000" channel="TVJ.jm">
+    <title>Nightly News</title>
+  </programme>
+  <programme start="20261231040000 +0000" stop="20261231040600 +0000" channel="TVJ.jm">
+    <title>GREETINGS ACROSS THE WORLD - 40</title>
+  </programme>
+  <programme start="20261231040600 +0000" stop="20261231043600 +0000" channel="TVJ.jm">
+    <title>Intense-2026.12.26 (RB)</title>
   </programme>
   <programme start="20261229193000 +0000" stop="20261229203000 +0000" channel="TVJSportsNetwork.jm">
     <title>ISSA BOYS AND GIRLS CHAMPS 2026 HIGHLIGHTS DAY 1</title>
@@ -590,6 +647,66 @@
   </programme>
   <programme start="20261230020000 +0000" stop="20261230040000 +0000" channel="TVJSportsNetwork.jm">
     <title>GIBSON MCCOOK RELAYS 2026 HIGHLIGHTS</title>
+  </programme>
+  <programme start="20261230040000 +0000" stop="20261230052959 +0000" channel="TVJSportsNetwork.jm">
+    <title>Fight Night 2: Amateur</title>
+  </programme>
+  <programme start="20261230053000 +0000" stop="20261230072959 +0000" channel="TVJSportsNetwork.jm">
+    <title>T20 Cricket: Tacky High School vs Clarendon College</title>
+  </programme>
+  <programme start="20261230073000 +0000" stop="20261230083000 +0000" channel="TVJSportsNetwork.jm">
+    <title>ISSA BOYS AND GIRLS CHAMPS 2026 HIGHLIGHTS DAY 1</title>
+  </programme>
+  <programme start="20261230083000 +0000" stop="20261230093000 +0000" channel="TVJSportsNetwork.jm">
+    <title>ISSA BOYS AND GIRLS CHAMPS 2026 HIGHLIGHTS DAY 2</title>
+  </programme>
+  <programme start="20261230093000 +0000" stop="20261230100000 +0000" channel="TVJSportsNetwork.jm">
+    <title>On The Sideline-Evander Holyfield</title>
+  </programme>
+  <programme start="20261230100000 +0000" stop="20261230105959 +0000" channel="TVJSportsNetwork.jm">
+    <title>RACKSTAR POOL TOURNAMENT 1</title>
+  </programme>
+  <programme start="20261230110000 +0000" stop="20261230125959 +0000" channel="TVJSportsNetwork.jm">
+    <title>Diamond Mile Part A</title>
+  </programme>
+  <programme start="20261230130000 +0000" stop="20261230135959 +0000" channel="TVJSportsNetwork.jm">
+    <title>RACKSTAR POOL TOURNAMENT 2</title>
+  </programme>
+  <programme start="20261230140000 +0000" stop="20261230160000 +0000" channel="TVJSportsNetwork.jm">
+    <title>JPL FOOTBALL-MATCH 88-2026.12.07</title>
+  </programme>
+  <programme start="20261230160000 +0000" stop="20261230170000 +0000" channel="TVJSportsNetwork.jm">
+    <title>SPORTS AWARDS 2026</title>
+  </programme>
+  <programme start="20261230170000 +0000" stop="20261230173000 +0000" channel="TVJSportsNetwork.jm">
+    <title>ON THE SIDELINE-VERONICA CAMPBELL-BROWN REVISED</title>
+  </programme>
+  <programme start="20261230173000 +0000" stop="20261230182500 +0000" channel="TVJSportsNetwork.jm">
+    <title>JAAA NATIONAL CHAMPS 2026-DAY 2 HIGHLIGHTS</title>
+  </programme>
+  <programme start="20261230182500 +0000" stop="20261230183959 +0000" channel="TVJSportsNetwork.jm">
+    <title>On The Sidelines: Marlon Samuels</title>
+  </programme>
+  <programme start="20261230184000 +0000" stop="20261230203000 +0000" channel="TVJSportsNetwork.jm">
+    <title>GIBSON MCCOOK RELAYS 2026 HIGHLIGHTS</title>
+  </programme>
+  <programme start="20261230203000 +0000" stop="20261230210000 +0000" channel="TVJSportsNetwork.jm">
+    <title>ON THE SIDELINES-TYSON GAY</title>
+  </programme>
+  <programme start="20261230210000 +0000" stop="20261230230000 +0000" channel="TVJSportsNetwork.jm">
+    <title>HORIZON NETBALL SERIES 2026.11.22-MEN</title>
+  </programme>
+  <programme start="20261230230000 +0000" stop="20261231005959 +0000" channel="TVJSportsNetwork.jm">
+    <title>Diamond Mile Part B</title>
+  </programme>
+  <programme start="20261231010000 +0000" stop="20261231015959 +0000" channel="TVJSportsNetwork.jm">
+    <title>RACKSTAR POOL TOURNAMENT 3</title>
+  </programme>
+  <programme start="20261231020000 +0000" stop="20261231040000 +0000" channel="TVJSportsNetwork.jm">
+    <title>JPL FOOTBALL-MATCH 88-2026.12.07</title>
+  </programme>
+  <programme start="20261231040000 +0000" stop="20261231041459 +0000" channel="TVJSportsNetwork.jm">
+    <title>Eastern Champs 2023 pt 3</title>
   </programme>
   <programme start="20261229000000 +0000" stop="20261229010000 +0000" channel="TheIslamicNetwork.tt">
     <title>The Right Fit</title>
