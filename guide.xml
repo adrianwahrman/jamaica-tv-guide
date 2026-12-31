@@ -309,33 +309,6 @@
   <programme start="20270101030000 +0000" stop="20270101033000 +0000" channel="MercyandTruthMinistriesTelevision.jm">
     <title>The Physician Needs The Great Physician</title>
   </programme>
-  <programme start="20261231000118 +0000" stop="20261231011900 +0000" channel="TVJ.jm">
-    <title>Prime Time News</title>
-  </programme>
-  <programme start="20261231011900 +0000" stop="20261231012500 +0000" channel="TVJ.jm">
-    <title>GREETINGS ACROSS THE WORLD - 40</title>
-  </programme>
-  <programme start="20261231012500 +0000" stop="20261231013000 +0000" channel="TVJ.jm">
-    <title>Lotto Draw</title>
-  </programme>
-  <programme start="20261231013000 +0000" stop="20261231023000 +0000" channel="TVJ.jm">
-    <title>ALL ANGLES</title>
-  </programme>
-  <programme start="20261231023000 +0000" stop="20261231033000 +0000" channel="TVJ.jm">
-    <title>Religious Hardtalk 2010</title>
-  </programme>
-  <programme start="20261231033000 +0000" stop="20261231040000 +0000" channel="TVJ.jm">
-    <title>Nightly News</title>
-  </programme>
-  <programme start="20261231040000 +0000" stop="20261231040600 +0000" channel="TVJ.jm">
-    <title>GREETINGS ACROSS THE WORLD - 40</title>
-  </programme>
-  <programme start="20261231040600 +0000" stop="20261231043600 +0000" channel="TVJ.jm">
-    <title>Intense-2026.12.26 (RB)</title>
-  </programme>
-  <programme start="20261231043600 +0000" stop="20261231064559 +0000" channel="TVJ.jm">
-    <title>Poppy Appeal Concert</title>
-  </programme>
   <programme start="20261231064600 +0000" stop="20261231090459 +0000" channel="TVJ.jm">
     <title>Fame Frequency: Carnival</title>
   </programme>
@@ -462,25 +435,7 @@
   <programme start="20270101040000 +0000" stop="20270101040600 +0000" channel="TVJ.jm">
     <title>GREETINGS ACROSS THE WORLD - 40</title>
   </programme>
-  <programme start="20261230230000 +0000" stop="20261231005959 +0000" channel="TVJSportsNetwork.jm">
-    <title>Diamond Mile Part B</title>
-  </programme>
-  <programme start="20261231010000 +0000" stop="20261231015959 +0000" channel="TVJSportsNetwork.jm">
-    <title>RACKSTAR POOL TOURNAMENT 3</title>
-  </programme>
-  <programme start="20261231020000 +0000" stop="20261231040000 +0000" channel="TVJSportsNetwork.jm">
-    <title>JPL FOOTBALL-MATCH 88-2026.12.07</title>
-  </programme>
-  <programme start="20261231040000 +0000" stop="20261231041459 +0000" channel="TVJSportsNetwork.jm">
-    <title>Eastern Champs 2023 pt 3</title>
-  </programme>
-  <programme start="20261231041500 +0000" stop="20261231054459 +0000" channel="TVJSportsNetwork.jm">
-    <title>T20 Cricket: Tacky High School vs Clarendon College</title>
-  </programme>
-  <programme start="20261231054500 +0000" stop="20261231064500 +0000" channel="TVJSportsNetwork.jm">
-    <title>JAAA NATIONAL CHAMPS 2026-DAY 2 HIGHLIGHTS</title>
-  </programme>
-  <programme start="20261231064500 +0000" stop="20261231083500 +0000" channel="TVJSportsNetwork.jm">
+  <programme start="20261231080121 +0000" stop="20261231083500 +0000" channel="TVJSportsNetwork.jm">
     <title>GIBSON MCCOOK RELAYS 2026 HIGHLIGHTS</title>
   </programme>
   <programme start="20261231083500 +0000" stop="20261231092959 +0000" channel="TVJSportsNetwork.jm">
