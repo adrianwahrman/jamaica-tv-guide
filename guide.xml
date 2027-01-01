@@ -204,34 +204,7 @@
   <programme start="20270104030000 +0000" stop="20270104070000 +0000" channel="JNN.jm">
     <title>Jamaican News Network</title>
   </programme>
-  <programme start="20261231200117 +0000" stop="20261231200200 +0000" channel="TVJ.jm">
-    <title>Lotto Draw</title>
-  </programme>
-  <programme start="20261231200200 +0000" stop="20261231202959 +0000" channel="TVJ.jm">
-    <title>JSCQ Best of 2026</title>
-  </programme>
-  <programme start="20261231203000 +0000" stop="20261231205959 +0000" channel="TVJ.jm">
-    <title>JSCQ Road to Finals</title>
-  </programme>
-  <programme start="20261231210000 +0000" stop="20261231215359 +0000" channel="TVJ.jm">
-    <title>JSCQ Grand Finale</title>
-  </programme>
-  <programme start="20261231215400 +0000" stop="20261231220000 +0000" channel="TVJ.jm">
-    <title>GREETINGS ACROSS THE WORLD - 40</title>
-  </programme>
-  <programme start="20261231220000 +0000" stop="20261231220500 +0000" channel="TVJ.jm">
-    <title>Lotto Draw</title>
-  </programme>
-  <programme start="20261231220500 +0000" stop="20261231223500 +0000" channel="TVJ.jm">
-    <title>Jamaica Magazine 2026</title>
-  </programme>
-  <programme start="20261231223500 +0000" stop="20261231232959 +0000" channel="TVJ.jm">
-    <title>Journey to the Past pt. 4</title>
-  </programme>
-  <programme start="20261231233000 +0000" stop="20261231235959 +0000" channel="TVJ.jm">
-    <title>Caribbean Medical: Gut Health</title>
-  </programme>
-  <programme start="20270101000000 +0000" stop="20270101011900 +0000" channel="TVJ.jm">
+  <programme start="20270101010118 +0000" stop="20270101011900 +0000" channel="TVJ.jm">
     <title>Prime Time News</title>
   </programme>
   <programme start="20270101011900 +0000" stop="20270101012500 +0000" channel="TVJ.jm">
@@ -387,22 +360,7 @@
   <programme start="20270102040000 +0000" stop="20270102040600 +0000" channel="TVJ.jm">
     <title>GREETINGS ACROSS THE WORLD - 40</title>
   </programme>
-  <programme start="20261231190500 +0000" stop="20261231205959 +0000" channel="TVJSportsNetwork.jm">
-    <title>Diamond Mile Part A</title>
-  </programme>
-  <programme start="20261231210000 +0000" stop="20261231214459 +0000" channel="TVJSportsNetwork.jm">
-    <title>Guardsman Games 2018</title>
-  </programme>
-  <programme start="20261231214500 +0000" stop="20261231230000 +0000" channel="TVJSportsNetwork.jm">
-    <title>MALE NETBALL PREMIERSHIP</title>
-  </programme>
-  <programme start="20261231230000 +0000" stop="20261231235959 +0000" channel="TVJSportsNetwork.jm">
-    <title>RACKSTAR POOL TOURNAMENT 1</title>
-  </programme>
-  <programme start="20270101000000 +0000" stop="20270101010000 +0000" channel="TVJSportsNetwork.jm">
-    <title>ISSA BOYS AND GIRLS CHAMPS 2026 HIGHLIGHTS DAY 3</title>
-  </programme>
-  <programme start="20270101010000 +0000" stop="20270101020000 +0000" channel="TVJSportsNetwork.jm">
+  <programme start="20270101010118 +0000" stop="20270101020000 +0000" channel="TVJSportsNetwork.jm">
     <title>REGGAE BOYS DOCUMENTARY</title>
   </programme>
   <programme start="20270101020000 +0000" stop="20270101043959 +0000" channel="TVJSportsNetwork.jm">
