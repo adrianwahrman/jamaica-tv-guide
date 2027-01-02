@@ -195,33 +195,6 @@
   <programme start="20270105030000 +0000" stop="20270105070000 +0000" channel="JNN.jm">
     <title>Jamaican News Network</title>
   </programme>
-  <programme start="20270101190300 +0000" stop="20270101200000 +0000" channel="TVJ.jm">
-    <title>KEEP SMILING JAMAICA</title>
-  </programme>
-  <programme start="20270101200000 +0000" stop="20270101200200 +0000" channel="TVJ.jm">
-    <title>Lotto Draw</title>
-  </programme>
-  <programme start="20270101200200 +0000" stop="20270101202959 +0000" channel="TVJ.jm">
-    <title>JSCQ Best of 2026</title>
-  </programme>
-  <programme start="20270101203000 +0000" stop="20270101205959 +0000" channel="TVJ.jm">
-    <title>JSCQ Road to Finals</title>
-  </programme>
-  <programme start="20270101210000 +0000" stop="20270101215359 +0000" channel="TVJ.jm">
-    <title>JSCQ Grand Finale</title>
-  </programme>
-  <programme start="20270101215400 +0000" stop="20270101220000 +0000" channel="TVJ.jm">
-    <title>GREETINGS ACROSS THE WORLD - 40</title>
-  </programme>
-  <programme start="20270101220000 +0000" stop="20270101220500 +0000" channel="TVJ.jm">
-    <title>Lotto Draw</title>
-  </programme>
-  <programme start="20270101220500 +0000" stop="20270101223500 +0000" channel="TVJ.jm">
-    <title>Jamaica Magazine 2026</title>
-  </programme>
-  <programme start="20270101223500 +0000" stop="20270101232959 +0000" channel="TVJ.jm">
-    <title>Best of Smile Producer's Pick</title>
-  </programme>
   <programme start="20270101233000 +0000" stop="20270101235959 +0000" channel="TVJ.jm">
     <title>Tis The Season E02</title>
   </programme>
@@ -368,18 +341,6 @@
   </programme>
   <programme start="20270103013000 +0000" stop="20270103032959 +0000" channel="TVJ.jm">
     <title>One Frequency Concert</title>
-  </programme>
-  <programme start="20270101193000 +0000" stop="20270101194459 +0000" channel="TVJSportsNetwork.jm">
-    <title>JAI pt. 4</title>
-  </programme>
-  <programme start="20270101194500 +0000" stop="20270101201500 +0000" channel="TVJSportsNetwork.jm">
-    <title>ON THE SIDELINE-MICHAEL FRATER</title>
-  </programme>
-  <programme start="20270101201500 +0000" stop="20270101211500 +0000" channel="TVJSportsNetwork.jm">
-    <title>JAAA NATIONAL CHAMPS 2026-DAY 1 HIGHLIGHTS</title>
-  </programme>
-  <programme start="20270101211500 +0000" stop="20270101225959 +0000" channel="TVJSportsNetwork.jm">
-    <title>JAI pt. 1</title>
   </programme>
   <programme start="20270101230000 +0000" stop="20270102004459 +0000" channel="TVJSportsNetwork.jm">
     <title>JAI pt. 2</title>
