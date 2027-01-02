@@ -195,39 +195,6 @@
   <programme start="20270105030000 +0000" stop="20270105070000 +0000" channel="JNN.jm">
     <title>Jamaican News Network</title>
   </programme>
-  <programme start="20270101233000 +0000" stop="20270101235959 +0000" channel="TVJ.jm">
-    <title>Tis The Season E02</title>
-  </programme>
-  <programme start="20270102000000 +0000" stop="20270102005400 +0000" channel="TVJ.jm">
-    <title>Prime Time News/Sports/Weather</title>
-  </programme>
-  <programme start="20270102005400 +0000" stop="20270102010000 +0000" channel="TVJ.jm">
-    <title>GREETINGS ACROSS THE WORLD - 40</title>
-  </programme>
-  <programme start="20270102010000 +0000" stop="20270102012500 +0000" channel="TVJ.jm">
-    <title>TIS THE SEASON-S02E03</title>
-  </programme>
-  <programme start="20270102012500 +0000" stop="20270102013300 +0000" channel="TVJ.jm">
-    <title>Lotto Draw</title>
-  </programme>
-  <programme start="20270102013300 +0000" stop="20270102020300 +0000" channel="TVJ.jm">
-    <title>Entertainment Report 2026</title>
-  </programme>
-  <programme start="20270102020300 +0000" stop="20270102023300 +0000" channel="TVJ.jm">
-    <title>JUSS BUSS-WEH YUH KNOW BOUT DANCEHALL S02</title>
-  </programme>
-  <programme start="20270102023300 +0000" stop="20270102033000 +0000" channel="TVJ.jm">
-    <title>Layers of Soul-S01E03</title>
-  </programme>
-  <programme start="20270102033000 +0000" stop="20270102040000 +0000" channel="TVJ.jm">
-    <title>Nightly News</title>
-  </programme>
-  <programme start="20270102040000 +0000" stop="20270102040600 +0000" channel="TVJ.jm">
-    <title>GREETINGS ACROSS THE WORLD - 40</title>
-  </programme>
-  <programme start="20270102040600 +0000" stop="20270102060559 +0000" channel="TVJ.jm">
-    <title>Tailored for Christmas</title>
-  </programme>
   <programme start="20270102060600 +0000" stop="20270102080559 +0000" channel="TVJ.jm">
     <title>Poppy Appeal Concert</title>
   </programme>
@@ -341,24 +308,6 @@
   </programme>
   <programme start="20270103013000 +0000" stop="20270103032959 +0000" channel="TVJ.jm">
     <title>One Frequency Concert</title>
-  </programme>
-  <programme start="20270101230000 +0000" stop="20270102004459 +0000" channel="TVJSportsNetwork.jm">
-    <title>JAI pt. 2</title>
-  </programme>
-  <programme start="20270102004500 +0000" stop="20270102005959 +0000" channel="TVJSportsNetwork.jm">
-    <title>JAI pt. 3</title>
-  </programme>
-  <programme start="20270102010000 +0000" stop="20270102015959 +0000" channel="TVJSportsNetwork.jm">
-    <title>RACKSTAR POOL TOURNAMENT 1</title>
-  </programme>
-  <programme start="20270102020000 +0000" stop="20270102040000 +0000" channel="TVJSportsNetwork.jm">
-    <title>GIBSON MCCOOK RELAYS 2026 HIGHLIGHTS</title>
-  </programme>
-  <programme start="20270102040000 +0000" stop="20270102052959 +0000" channel="TVJSportsNetwork.jm">
-    <title>Fight Night 2: Main Fight</title>
-  </programme>
-  <programme start="20270102053000 +0000" stop="20270102063000 +0000" channel="TVJSportsNetwork.jm">
-    <title>ISSA BOYS AND GIRLS CHAMPS 2026 HIGHLIGHTS DAY 2</title>
   </programme>
   <programme start="20270102063000 +0000" stop="20270102073000 +0000" channel="TVJSportsNetwork.jm">
     <title>ISSA BOYS AND GIRLS CHAMPS 2026 HIGHLIGHTS DAY 3</title>
